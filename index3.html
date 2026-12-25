@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="assets/js/analytics.js"></script>
+
+  <!-- ==== EDIT: 사이트 제목 / 설명 ==== -->
+  <title>Anthony Han</title>
+  <meta name="description" content="Personal homepage">
+  <meta name="author" content="Anthony Han">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Anthony Han">
+  <meta property="og:description" content="Personal homepage">
+  <meta property="og:url" content="https://han942.github.io/website/index3.html">
+
+  <link rel="canonical" href="https://han942.github.io/website/index3.html">
+  <link rel="alternate" hreflang="en" href="https://han942.github.io/website/index3.html">
+  <link rel="alternate" hreflang="ko" href="https://han942.github.io/website/index3_kr.html">
+  <link rel="alternate" hreflang="x-default" href="https://han942.github.io/website/index3.html">
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
+  <link rel="stylesheet" href="assets/css/style3.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6/css/all.min.css"></noscript>
+
+  <!-- 저장된 테마를 렌더링 전에 적용 (깜빡임 방지). 언어는 페이지별로 고정합니다. -->
+  <script>
+    (function () {
+      var d = document.documentElement;
+
+      var theme;
+      try { theme = localStorage.getItem('theme'); } catch (e) { /* ignore */ }
+      if (theme !== 'dark' && theme !== 'light') {
+        theme = 'light';
+      }
+      d.setAttribute('data-theme', theme);
+    })();
+  </script>
+</head>
+
+<body>
+  <!-- ============================= MASTHEAD ============================= -->
+  <div class="masthead">
+    <div class="masthead__inner-wrap">
+      <a class="site-title" href="index3.html"><span class="en">Anthony Han</span></a>
+
+      <!-- 모든 섹션이 한 페이지에 이어지므로, 상단 메뉴는 해당 섹션으로 스크롤한다 -->
+      <nav class="section-nav" aria-label="Section navigation">
+        <a class="section-nav__link active" href="#about"><span class="en">About Me</span></a>
+        <a class="section-nav__link" href="#education"><span class="en">Education</span></a>
+        <a class="section-nav__link" href="#experience"><span class="en">Experience</span></a>
+        <a class="section-nav__link" href="#projects"><span class="en">Projects</span></a>
+        <a class="section-nav__link" href="#hackathons"><span class="en">Hackathon</span></a>
+      </nav>
+
+      <div class="masthead__actions">
+        <nav class="lang-switch" aria-label="Language selection">
+          <span class="lang-switch__label">Language :</span>
+          <a class="lang-opt" href="index3.html" lang="en" hreflang="en" aria-current="page">EN</a>
+          <span class="lang-switch__sep">|</span>
+          <a class="lang-opt" href="index3_kr.html" lang="ko" hreflang="ko">KR</a>
+        </nav>
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle dark mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+            <path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.2" fill="currentColor"></circle>
+            <g stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+              <path d="M12 2.5v2.2M12 19.3v2.2M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6"></path>
+            </g>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="content">
+
+    <!-- ------------------------- ABOUT ME ------------------------- -->
+    <section id="about" class="block">
+      <h2 class="section-title"><span class="en">About Me</span></h2>
+
+      <div class="profile-section">
+        <div class="author__avatar">
+          <!-- EDIT: 프로필 사진은 assets/images/anthony_image.jpg 파일을 교체 -->
+          <img src="assets/images/anthony_image.jpg" alt="Profile photo of Anthony Han">
+        </div>
+
+        <div class="profile-info">
+          <h1 class="name"><span class="en">Anthony Han</span></h1>
+          <!-- EDIT: 한 줄 소개 (직함 @ 소속) -->
+          <p class="profile-title">
+            <span class="en">Ex-AI Engineer Intern @ IBM | Mechanical Energy Engineering @ CAU</span>
+          </p>
+          <p class="location"><i class="fas fa-fw fa-map-marker-alt" aria-hidden="true"></i><span class="en">Atlanta, GA</span></p>
+
+          <ul class="social-list">
+            <li><a class="social-link" href="mailto:hananthony1@gmail.com" aria-label="Email" title="Email"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i></a></li>
+            <li><a class="social-link" href="https://github.com/han942" aria-label="GitHub" title="GitHub"><i class="fab fa-fw fa-github" aria-hidden="true"></i></a></li>
+            <li><a class="social-link" href="https://www.linkedin.com/in/anthonyseunghan/" aria-label="LinkedIn" title="LinkedIn"><i class="fab fa-fw fa-linkedin-in" aria-hidden="true"></i></a></li>
+            <!-- EDIT: Add href="..." to the C.V anchor when the URL is ready. -->
+            <li><a class="social-link cv-link" aria-label="C.V" title="C.V">C.V</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- EDIT: 자기소개 문단 -->
+      <div class="about-text">
+        <p class="en">
+          I'm an undergraduate student at <a href="https://neweng.cau.ac.kr/index.do">Chung-Ang University</a>, majoring in
+          <a href="https://www.cau.ac.kr/cms/FR_CON/index.do?CONTENTS_NO=5&amp;MENU_ID=1030&amp;P_TAB_NO=5&amp;TAB_NO=0">Mechanical Energy Engineering</a>. My interests mainly lie in
+          Data Science, Developing AI agents, and in Recommendation Systems. I'm also finding ways to integrate those areas with my mechanical/energy engineering background.<br><br>
+          Previously, I've worked as an AI Engineer Intern at IBM, developed Multi-Scale AI agents and
+          AI-powered custom IT management dashboards (ITAM) for clients detected from IBM's observability solution (IBM Instana).
+        </p>
+
+      </div>
+    </section>
+
+    <!-- ------------------------- EDUCATION ------------------------- -->
+    <!-- 레일에 한 줄씩 매달리는 항목입니다. 로고는 .card__head 안의 .card__logo 이미지입니다 -->
+    <section id="education" class="block">
+      <h2 class="section-title"><span class="en">Education</span></h2>
+
+      <div class="card-grid">
+        <article class="card edu-primary">
+          <div class="card__head">
+            <div class="card__identity">
+              <div>
+                <h3 class="card__title"><span class="en">Chung-Ang University</span></h3>
+                <p class="card__sub"><span class="en">B.E. · Mechanical Energy Engineering</span></p>
+              </div>
+            </div>
+            <span class="card__date"><span class="en">Mar. 2021 - Feb. 2027 (Expected)</span></span>
+            <img class="card__logo card__logo--emblem" src="assets/images/logo-cau.svg" alt="">
+          </div>
+
+          <dl class="edu-rows">
+            <div class="edu-row">
+              <dt><span class="en">Degree</span></dt>
+              <dd><span class="en">Bachelor of Engineering (B.E.)</span></dd>
+            </div>
+            <div class="edu-row">
+              <dt><span class="en">Major</span></dt>
+              <dd><span class="en">Mechanical Energy Engineering</span></dd>
+            </div>
+            <div class="edu-row">
+              <dt>GPA</dt>
+              <dd><strong>4.1 / 4.5</strong></dd>
+            </div>
+            <!-- EDIT: index.html에 수강 과목 정보가 없어 임시값을 넣었습니다. 실제 수강 과목으로 교체해 주세요. -->
+            <div class="edu-row">
+              <dt><span class="en">Coursework</span></dt>
+              <dd class="mock"><span class="en">Linear Algebra, Computer Programming, Data Structures, Databases, Data Processing & Analysis</span>
+                </dd>
+            </div>
+            <!-- EDIT: 실제 수상 내역으로 교체해 주세요. -->
+            <div class="edu-row">
+              <dt><span class="en">Awards</span></dt>
+              <dd class="mock"><span class="en">Dean's List (Spring 26`- 1st of Class)</span></dd>
+            </div>
+          </dl>
+        </article>
+
+
+      </div>
+    </section>
+
+    <!-- ------------------------ EXPERIENCE ------------------------ -->
+    <!-- 레일에 한 줄씩 매달리는 항목입니다. 로고는 .card__head 안의 .card__logo 이미지입니다 -->
+    <section id="experience" class="block">
+      <h2 class="section-title"><span class="en">Work Experience</span></h2>
+
+      <div class="card-grid">
+        <article class="card">
+          <div class="card__head">
+            <div class="card__identity">
+              <div>
+                <h3 class="card__title"><span class="en">IBM</span></h3>
+                <p class="card__sub">AI Engineer Intern, Client Engineering Team</p>
+                <p class="card__role"><i class="fas fa-fw fa-map-marker-alt" aria-hidden="true"></i>Seoul, Korea</p>
+              </div>
+            </div>
+            <span class="card__date"><span class="en">Jul. 2026 - Sep. 2026</span></span>
+            <img class="card__logo" src="assets/images/logo-ibm.svg" alt="">
+          </div>
+
+          <ul class="experience-items">
+            <li>
+              <h4 class="experience-item__title"><span class="en">Multi-AI Agent System for Enterprise Applications</span></h4>
+              <p class="experience-item__summary">
+                <span class="en">Built RAG-powered multi-agent workflows and automated trace-based <strong>LLM-as-a-judge</strong> evaluations to standardize agent performance assessment.</span>
+
+              </p>
+            </li>
+            <li>
+              <h4 class="experience-item__title"><span class="en">IT Asset Management Dashboard Development</span></h4>
+              <p class="experience-item__summary">
+                <span class="en">Built an IBM Instana-based dashboard for <strong>2+ client PoCs</strong> and product implementations; batch API requests cut initial loading time by <strong>over 90%</strong> and asset collection time by <strong>over 40%</strong>.</span>
+
+              </p>
+            </li>
+            <li>
+              <h4 class="experience-item__title"><span class="en">Technical Seminars / Conferences</span></h4>
+              <p class="experience-item__summary">
+                <span class="en">Presented IBM software solutions to <strong>10+ client representatives</strong> at technical seminars and conferences, arranging follow-up product adoption meetings.</span>
+
+              </p>
+              <ul class="experience-events">
+                <li>
+                  <a href="https://events.linuxfoundation.org/archive/2026/open-source-summit-korea/" target="_blank" rel="noopener noreferrer">Open Source Summit Korea 2026</a>
+                  <span class="experience-event__meta"><span class="en">Aug. 11–12, 2026 · The Linux Foundation</span></span>
+                </li>
+                <li>
+                  <a href="https://events.linuxfoundation.org/mcp-dev-summit-seoul/" target="_blank" rel="noopener noreferrer">MCP Dev Summit Seoul 2026</a>
+                  <span class="experience-event__meta"><span class="en">Aug. 13–14, 2026 · The Linux Foundation / AAIF</span></span>
+                </li>
+                <li>
+                  <a href="https://www.ibm.com/kr-ko/think/videos" target="_blank" rel="noopener noreferrer">IBM AI Summit Korea 2026</a>
+                  <span class="experience-event__meta"><span class="en">Sep. 1, 2026 · IBM</span></span>
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="card__head">
+            <div class="card__identity">
+              <div>
+                <h3 class="card__title"><a href="https://ecsl.cau.ac.kr/">CAU Energy Conversion System LAB (ECSL)</a></h3>
+                <p class="card__sub"><span class="en">Research Intern</span></p>
+                <p class="card__role"><i class="fas fa-fw fa-map-marker-alt" aria-hidden="true"></i>Seoul, Korea</p>
+              </div>
+            </div>
+            <span class="card__date"><span class="en">Jul. 2025 - Oct. 2025</span></span>
+            <img class="card__logo" src="assets/images/logo-ecsl.png" alt="">
+          </div>
+
+          <ul class="experience-items">
+            <li>
+              <h4 class="experience-item__title"><span class="en">Coal-Fired Power Plant to Sustainable AI Data Centers</span></h4>
+              <p class="experience-item__summary">
+                <span class="en">Reviewed the technical feasibility of repurposing a retired coal-fired power plant as AI data centers and analyzed <a href="https://engineering.fb.com/2018/06/05/data-center-engineering/statepoint-liquid-cooling/">StatePoint Liquid Cooling (SPLC)</a> for energy-efficient thermal management.</span>
+
+              </p>
+            </li>
+            <li>
+              <h4 class="experience-item__title"><span class="en">Academic Activities</span></h4>
+              <p class="experience-item__summary">
+                <span class="en">Reviewed <strong>5+ manuscripts</strong> submitted to <i>JMST</i> and attended seminars on data center cooling and future mobility energy systems.</span>
+
+              </p>
+              <ul class="experience-events">
+                <li>
+                  <a href="https://ksme.or.kr/Conference/ConferenceView.asp?AC=3&amp;CODE=C320250703&amp;sub_param=4&amp;top_param=1" target="_blank" rel="noopener noreferrer"><span class="en">3rd Integrated Workshop on Electronics Cooling &amp; Thermal Management</span></a>
+                  <span class="experience-event__meta"><span class="en">Aug. 11–12, 2025 · THE PLAZA Seoul</span></span>
+                </li>
+                <li>
+                  <a href="https://me.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98-%EB%B0%8F-%ED%96%89%EC%82%AC/?mod=document&amp;uid=21283" target="_blank" rel="noopener noreferrer"><span class="en">Future Mobility Energy Systems: Performance &amp; Safety</span></a>
+                  <span class="experience-event__meta"><span class="en">Oct. 22, 2025 · Seoul National University</span></span>
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ------------------------- PROJECTS ------------------------- -->
+    <!-- .card-grid--tiles: 한 줄(row)에 2개씩 타일로 배치됩니다. 클래스를 빼면 레일에 한 줄씩 배치됩니다 -->
+    <!-- 이미지를 넣으려면 .card__head 바로 다음에 <img class="card__media" src="..." alt="..."> 를 추가합니다 -->
+    <section id="projects" class="block">
+      <div class="section-heading">
+        <h2 class="section-title"><span class="en">Projects</span></h2>
+        <a class="repo-badge" href="https://github.com/han942/ai-ds-projects" aria-label="View the ai-ds-projects repository on GitHub">
+          <i class="fab fa-github" aria-hidden="true"></i>
+          <span>ai-ds-projects</span>
+        </a>
+      </div>
+
+      <div class="card-grid card-grid--tiles">
+        <!-- 1. Restaurant recommender -->
+        <article class="card">
+          <div class="card__head">
+            <div>
+              <h3 class="card__title"><span class="en">Multi-Stage Restaurant Recommendation System</span></h3>
+            </div>
+            <span class="card__date"><span class="en">Dec. 2025 - Present</span></span>
+          </div>
+          <p class="card__desc">
+            <span class="en">Developed a two-stage restaurant recommendation system using self-crawled data of over 90K+ user experiences, studying ways how to improve personalized restaurant recommendation quality.</span>
+
+          </p>
+          <div class="card__meta">
+            <span class="tech-stack" aria-label="Tech stack">
+              <img src="https://img.shields.io/badge/Python-3776AB?logo=python&amp;logoColor=white" alt="Python" loading="lazy">
+              <img src="https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&amp;logoColor=white" alt="PyTorch" loading="lazy">
+              <img src="https://img.shields.io/badge/PostgreSQL-336791?logo=postgresql&amp;logoColor=white" alt="PostgreSQL" loading="lazy">
+              <img src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&amp;logoColor=white" alt="MySQL" loading="lazy">
+              <img src="https://img.shields.io/badge/MLflow-0194E2?logo=mlflow&amp;logoColor=white" alt="MLflow" loading="lazy">
+              <img src="https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&amp;logoColor=white" alt="Streamlit" loading="lazy">
+            </span>
+            <span class="card__links">
+              <a class="project-link project-link--repo" href="https://github.com/han942/ai-ds-projects/tree/main/projects/rating_recsys" aria-label="View rating_recsys source code on GitHub">
+                <i class="fab fa-github" aria-hidden="true"></i>
+                <span class="project-link__repo"><span>rating_recsys</span></span>
+              </a>
+            </span>
+          </div>
+        </article>
+
+        <!-- 2. LLM personalization research -->
+        <article class="card">
+          <div class="card__head">
+            <div>
+              <h3 class="card__title"><span class="en">LLM Personalization &amp; Evaluation via Activation Steering</span></h3>
+            </div>
+            <span class="card__date"><span class="en">Sep. 2026 - Nov. 2026</span></span>
+          </div>
+          <p class="card__desc">
+            <span class="en">Evaluated training-free activation steering on <strong>Qwen3-4B</strong> and <strong>Llama-3.1-8B-Instruct</strong> using the <a href="https://arxiv.org/pdf/2404.16019">PRISM dataset</a> (1,500 users) with Jev (Perplexity Decider) and embedding evaluations. Survey-based steering aligned responses with stated preferences while preserving quality (<strong>0.61 win rate</strong> vs. prompt degradation), while root-cause diagnostics showed fixed per-user vectors did not improve revealed preference due to weak per-user signal.</span>
+
+          </p>
+          <div class="card__meta">
+            <span class="tech-stack" aria-label="Tech stack">
+              <img src="https://img.shields.io/badge/Python-3776AB?logo=python&amp;logoColor=white" alt="Python" loading="lazy">
+              <img src="https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&amp;logoColor=white" alt="PyTorch" loading="lazy">
+              <span class="model-badge" aria-label="Hugging Face, Qwen3 4B">
+                <span class="model-badge__label">
+                  <img src="https://cdn.simpleicons.org/huggingface/FFFFFF" alt="" aria-hidden="true" loading="lazy">
+                  HuggingFace
+                </span>
+                <span class="model-badge__model">
+                  <img src="https://cdn.simpleicons.org/qwen/FFFFFF" alt="" aria-hidden="true" loading="lazy">
+                  Qwen3 4B
+                </span>
+              </span>
+              <span class="model-badge" aria-label="Hugging Face, Meta, Llama 3.1 8B">
+                <span class="model-badge__label">
+                  <img src="https://cdn.simpleicons.org/huggingface/FFFFFF" alt="" aria-hidden="true" loading="lazy">
+                  HuggingFace
+                </span>
+                <span class="model-badge__model">
+                  <img src="https://cdn.simpleicons.org/meta/FFFFFF" alt="" aria-hidden="true" loading="lazy">
+                  Llama 3.1 8B
+                </span>
+              </span>
+              <img src="https://img.shields.io/badge/OpenRouter-6467F2?logo=openrouter&amp;logoColor=white" alt="OpenRouter" loading="lazy">
+              <img src="https://img.shields.io/badge/Perplexity%20Jev-1FB8CD?logo=perplexity&amp;logoColor=white" alt="Perplexity Jev" loading="lazy">
+            </span>
+          </div>
+        </article>
+
+        <!-- 3. News simplification -->
+        <article class="card">
+          <div class="card__head">
+            <div>
+              <h3 class="card__title"><span class="en">News Simplification for Youth via LLM Fine-Tuning</span></h3>
+            </div>
+            <span class="card__date"><span class="en">Mar. 2025 - Jul. 2025</span></span>
+          </div>
+          <p class="card__desc">
+            <span class="en">Fine-tuned <a href="https://huggingface.co/google/gemma-3-1b-it">Gemma 3-1B</a> with QLoRA on <strong>15,894 Korean text pairs</strong> synthesized from <a href="https://www.korean.go.kr/front_eng/main.do">NIKL</a> using GPT-4o. Simplified news for younger readers while fully preserving the original numbers, amounts, and ratios in <strong>75%+ of samples</strong>.</span>
+
+          </p>
+          <div class="card__meta">
+            <span class="tech-stack" aria-label="Tech stack">
+              <img src="https://img.shields.io/badge/Python-3776AB?logo=python&amp;logoColor=white" alt="Python" loading="lazy">
+              <img src="https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&amp;logoColor=white" alt="PyTorch" loading="lazy">
+              <span class="model-badge" aria-label="Hugging Face, Google Gemini, Gemma 3 1B">
+                <span class="model-badge__label">
+                  <img src="https://cdn.simpleicons.org/huggingface/FFFFFF" alt="" aria-hidden="true" loading="lazy">
+                  HuggingFace
+                </span>
+                <span class="model-badge__model">
+                  <img src="https://cdn.simpleicons.org/googlegemini/FFFFFF" alt="" aria-hidden="true" loading="lazy">
+                  Gemma 3 1B
+                </span>
+              </span>
+              <img src="https://img.shields.io/badge/TRL%2FPEFT-E36209?logo=huggingface&amp;logoColor=white" alt="TRL/PEFT" loading="lazy">
+            </span>
+            <span class="card__links">
+              <a class="project-link project-link--repo" href="https://github.com/han942/ai-ds-projects/tree/main/projects/NLP_Newspaper_CUAI" aria-label="View NLP_Newspaper_CUAI source code on GitHub">
+                <i class="fab fa-github" aria-hidden="true"></i>
+                <span class="project-link__repo"><span>NLP_Newspaper_CUAI</span></span>
+              </a>
+            </span>
+          </div>
+        </article>
+
+        <!-- 4. Hotel GEO diagnosis platform -->
+        <article class="card">
+          <div class="card__head">
+            <div>
+              <h3 class="card__title"><span class="en">URL-based AI Search Visibility (GEO) Diagnosis Platform for Hotels</span></h3>
+            </div>
+            <span class="card__date"><span class="en">Dec. 2025 - Mar. 2026</span></span>
+          </div>
+          <p class="card__desc">
+            <span class="en">Developed a URL-based <strong><a href="https://en.wikipedia.org/wiki/Generative_engine_optimization">GEO</a></strong> audit platform with <Strong>Kaicore Corp</Strong>, enabling <strong>10+ prospective clients</strong> to assess hotel websites and receive automated AI-search visibility reports. Built review crawlers and modernized the agency website's UI/UX and SEO/GEO settings using MCP workflows.</span>
+
+          </p>
+          <div class="card__meta">
+            <span class="tech-stack tech-stack--grouped" aria-label="Tech stack">
+              <span class="tech-stack-group">
+                <span class="tech-stack-label"><span class="en">Front:</span></span>
+                <span class="tech-stack-items">
+                  <img src="https://img.shields.io/badge/React-20232A?logo=react&amp;logoColor=61DAFB" alt="React" loading="lazy">
+                  <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&amp;logoColor=white" alt="TypeScript" loading="lazy">
+                  <img src="https://img.shields.io/badge/Vite-646CFF?logo=vite&amp;logoColor=white" alt="Vite" loading="lazy">
+                  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS" loading="lazy">
+                </span>
+              </span>
+              <span class="tech-stack-group">
+                <span class="tech-stack-label"><span class="en">Back:</span></span>
+                <span class="tech-stack-items">
+                  <img src="https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&amp;logoColor=white" alt="Node.js" loading="lazy">
+                  <img src="https://img.shields.io/badge/Playwright-2EAD33" alt="Playwright" loading="lazy">
+                  <img src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&amp;logoColor=white" alt="SQLite" loading="lazy">
+                  <img src="https://img.shields.io/badge/Resend-000000?logo=resend&amp;logoColor=white" alt="Resend" loading="lazy">
+                  <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&amp;logoColor=white" alt="Docker" loading="lazy">
+                </span>
+              </span>
+            </span>
+          </div>
+        </article>
+
+        <!-- 5. Global supermarket dashboard -->
+        <article class="card">
+          <div class="card__head">
+            <div>
+              <h3 class="card__title"><span class="en">Global Supermarket Retail Loss &amp; Business Dashboard</span>
+                </h3>
+            </div>
+            <span class="card__date"><span class="en">Mar. 2025</span></span>
+          </div>
+          <p class="card__desc">
+            <span class="en">Analyzed customer, product, market, order, and shipping data from 50K+ global retail transactions, identified key drivers of financial losses, and proposed three business improvement strategies, including discount policy optimization and product portfolio management.</span>
+
+          </p>
+          <div class="card__meta">
+            <span class="tech-stack" aria-label="Tech stack">
+              <img src="https://img.shields.io/badge/Python-3776AB?logo=python&amp;logoColor=white" alt="Python" loading="lazy">
+              <img src="https://img.shields.io/badge/Pandas-150458?logo=pandas&amp;logoColor=white" alt="Pandas" loading="lazy">
+              <img src="https://img.shields.io/badge/SciPy-0C55A5?logo=scipy&amp;logoColor=white" alt="SciPy" loading="lazy">
+              <img src="https://img.shields.io/badge/Seaborn-4C72B0" alt="Seaborn" loading="lazy">
+              <img src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&amp;logoColor=white" alt="MySQL" loading="lazy">
+              <img src="https://img.shields.io/badge/Vanilla%20JS-F7DF1E?logo=javascript&amp;logoColor=black" alt="Vanilla JS" loading="lazy">
+            </span>
+            <span class="card__links">
+              <a class="project-link project-link--repo" href="https://github.com/han942/ai-ds-projects/tree/main/projects/Global_Supermarket_Analysis" aria-label="View Global_Supermarket_Analysis source code on GitHub">
+                <i class="fab fa-github" aria-hidden="true"></i>
+                <span class="project-link__repo"><span>Global_Supermarket_Analysis</span></span>
+              </a>
+              <a class="project-link" href="projects/global-supermarket/dashboard.html" target="_blank" rel="noopener" title="Open dashboard">
+                <i class="fas fa-chart-line" aria-hidden="true"></i>
+                <span class="sr-only en">Dashboard</span>
+              </a>
+              <a class="project-link" href="https://github.com/han942/ai-ds-projects/blob/main/projects/Global_Supermarket_Analysis/Global_Supermarket_Analysis.pdf" title="Read project report">
+                <i class="far fa-file-lines" aria-hidden="true"></i>
+                <span class="sr-only en">Report</span>
+              </a>
+            </span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ------------------------- HACKATHON ------------------------ -->
+    <!-- .card-grid--tiles: 한 줄(row)에 2개씩 타일로 배치됩니다. 클래스를 빼면 레일에 한 줄씩 배치됩니다 -->
+    <section id="hackathons" class="block">
+      <h2 class="section-title"><span class="en">Hackathon</span></h2>
+
+      <div class="card-grid card-grid--tiles">
+        <article class="card">
+          <div class="card__head">
+            <div>
+              <h3 class="card__title"><span class="en"><a href="https://codex-community-korea.skysplit.chatgpt.site/en/hackathon/seoul-2026">Codex Community Hackathon</a> — Campus Mate</span></h3>
+              <p class="card__sub"><span class="en">AI-powered campus lunch pairing service</span></p>
+            </div>
+            <span class="card__date"><span class="en">Aug. 2026</span></span>
+          </div>
+          <p class="card__desc">
+            <span class="en">Built an Lunch matching service to connect students based on their interests using Express/TypeScript. Selected as one of the <strong>Top 5</strong> services at a hackathon hosted by OpenAI.</span>
+
+          </p>
+          <div class="card__meta">
+            <span class="tech-stack tech-stack--grouped" aria-label="Tech stack">
+              <span class="tech-stack-group">
+                <span class="tech-stack-label"><span class="en">Front:</span></span>
+                <span class="tech-stack-items">
+                  <img src="https://img.shields.io/badge/React-20232A?logo=react&amp;logoColor=61DAFB" alt="React" loading="lazy">
+                  <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&amp;logoColor=white" alt="TypeScript" loading="lazy">
+                  <img src="https://img.shields.io/badge/Vite-646CFF?logo=vite&amp;logoColor=white" alt="Vite" loading="lazy">
+                </span>
+              </span>
+              <span class="tech-stack-group">
+                <span class="tech-stack-label"><span class="en">Back:</span></span>
+                <span class="tech-stack-items">
+                  <img src="https://img.shields.io/badge/Express-000000?logo=express&amp;logoColor=white" alt="Express" loading="lazy">
+                  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&amp;logoColor=white" alt="PostgreSQL" loading="lazy">
+                  <img src="https://img.shields.io/badge/Supabase%20Auth-3ECF8E?logo=supabase&amp;logoColor=black" alt="Supabase Auth" loading="lazy">
+                  <img src="https://img.shields.io/badge/Docker%20Compose-2496ED?logo=docker&amp;logoColor=white" alt="Docker Compose" loading="lazy">
+                </span>
+              </span>
+            </span>
+            <span class="card__links">
+              <a class="project-link" href="https://campusmate.site" title="Open live demo">
+                <i class="fas fa-circle-play" aria-hidden="true"></i>
+                <span class="sr-only en">Live Demo</span>
+              </a>
+              <a class="project-link project-link--repo" href="https://github.com/han942/codex-hackathon" aria-label="View codex-hackathon on GitHub">
+                <i class="fab fa-github" aria-hidden="true"></i>
+                <span class="project-link__repo"><span>codex-hackathon</span></span>
+              </a>
+            </span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__head">
+            <div>
+              <h3 class="card__title"><span class="en">Fraudulent Account Detection with Ensemble Learning</span></h3>
+              <p class="card__sub"><span class="en">Internal data competition — 1st Place (Grand Prize)</span></p>
+            </div>
+            <span class="card__date"><span class="en">May 2025</span></span>
+          </div>
+          <p class="card__desc">
+            <span class="en">Led the team to <strong>1st Place (Grand Prize)</strong> with a stacked XGBoost/CatBoost ensemble and Optuna tuning, improving <strong>Average Precision (AP) by over 20%</strong> against the baseline.</span>
+
+          </p>
+          <div class="card__meta">
+            <span class="tech-stack" aria-label="Tech stack">
+              <img src="https://img.shields.io/badge/Python-3776AB?logo=python&amp;logoColor=white" alt="Python" loading="lazy">
+              <img src="https://img.shields.io/badge/XGBoost-189FDD" alt="XGBoost" loading="lazy">
+              <img src="https://img.shields.io/badge/CatBoost-FFCC00" alt="CatBoost" loading="lazy">
+              <img src="https://img.shields.io/badge/Optuna-2C5BB4?logo=optuna&amp;logoColor=white" alt="Optuna" loading="lazy">
+            </span>
+            <!-- EDIT: GitHub 저장소가 있으면 아래 링크의 주석을 해제하고 URL을 채워 주세요
+            <span class="card__links">
+              <a class="project-link" href="GITHUB_URL" title="View source code on GitHub">
+                <i class="fab fa-github" aria-hidden="true"></i>
+                <span class="sr-only en">Code</span><span class="sr-only ko">코드</span>
+              </a>
+            </span>
+            -->
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- ============================== FOOTER ============================== -->
+  <div id="footer" class="page__footer">
+    <footer>
+      <p class="copyright">
+        © <strong><span id="year">2026</span></strong> <span class="en">Anthony Han</span>.
+        <span class="en">Powered by GitHub Pages.</span>
+      </p>
+    </footer>
+  </div>
+
+  <script src="assets/js/script3.js"></script>
+</body></html>
