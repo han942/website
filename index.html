@@ -21,9 +21,9 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230F4C81'/%3E%3Ctext x='16' y='21.5' text-anchor='middle' font-family='Lato,Arial,sans-serif' font-size='18' font-weight='900' fill='%23FFFFFF'%3EA%3C/text%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6fab'/%3E%3Ctext x='16' y='21.5' text-anchor='middle' font-family='Pretendard,Inter,Arial,sans-serif' font-size='18' font-weight='700' fill='%23ffffff'%3EA%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="assets/css/main.css">
 
   <script>
@@ -37,126 +37,131 @@
 </head>
 
 <body>
-  <!-- =================== MOBILE / TABLET STICKY BAR ===================== -->
-  <header class="mobile-topbar">
-    <nav class="mobile-nav" aria-label="Section navigation">
-      <a class="mobile-nav__link is-active" href="#about">About</a>
+  <!-- =================== MOBILE STICKY BAR (< 760px) =================== -->
+  <header class="mobile-bar">
+    <div class="mobile-bar__top">
+      <a class="mobile-brand" href="#about">Anthony Han</a>
+      <div class="mobile-controls-slot" id="mobile-controls-slot"></div>
+    </div>
+    <nav class="mobile-bar__nav" aria-label="Section navigation">
+      <a class="mobile-nav__link is-active" href="#about">About Me</a>
       <a class="mobile-nav__link" href="#education">Education</a>
       <a class="mobile-nav__link" href="#experience">Work Experience</a>
-      <a class="mobile-nav__link" href="#projects">Research &amp; Projects</a>
-      <a class="mobile-nav__link" href="#hackathons">Hackathons</a>
+      <a class="mobile-nav__link" href="#projects">Projects</a>
+      <a class="mobile-nav__link" href="#hackathons">Hackathon</a>
     </nav>
-    <div class="mobile-actions">
-      <nav class="lang-switch" aria-label="Language selection">
-        <a class="lang-opt" href="./" lang="en" hreflang="en" aria-current="page">EN</a>
-        <span class="lang-switch__sep" aria-hidden="true">|</span>
-        <a class="lang-opt" href="kr/" lang="ko" hreflang="ko">KR</a>
-      </nav>
-      <button id="theme-toggle-mobile" class="icon-btn js-theme-toggle" type="button" aria-label="Toggle dark mode">
-        <svg class="icon-moon" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true">
-          <path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path>
-        </svg>
-        <svg class="icon-sun" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true">
-          <circle cx="12" cy="12" r="4.2" fill="currentColor"></circle>
-          <g stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
-            <path d="M12 2.5v2.2M12 19.3v2.2M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6"></path>
-          </g>
-        </svg>
-      </button>
-    </div>
   </header>
 
-  <!-- ========================= TWO-COLUMN SHELL ========================= -->
-  <div class="layout">
+  <!-- ============================== SHELL ============================== -->
+  <div class="shell">
 
-    <!-- ======================= LEFT STICKY SIDEBAR ====================== -->
-    <aside class="sidebar">
-      <div class="sidebar__profile">
-        <img class="sidebar__avatar" src="assets/images/anthony_image.jpg" alt="Portrait of Anthony Han" width="160" height="160">
-        <h1 class="sidebar__name">Anthony Han</h1>
-        <p class="sidebar__role">Ex-AI Engineer Intern @ IBM<br>CAU Mechanical Energy Eng.</p>
+    <!-- STICKY LEFT RAIL (>= 760px) -->
+    <aside class="left-rail" aria-label="Profile and navigation">
+      <h1 class="rail-name"><a href="#about">Anthony Han</a></h1>
+      <img class="rail-avatar" src="assets/images/anthony_image.jpg" alt="Portrait of Anthony Han" width="104" height="104">
+      <p class="rail-role">Ex-AI Engineer Intern @ IBM<br>Mechanical Energy Engineering @ CAU</p>
+      <p class="rail-location">
+        <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 1 1 18 0z"></path>
+          <circle cx="12" cy="10" r="3"></circle>
+        </svg>
+        <span>Atlanta, GA</span>
+      </p>
+
+      <div class="social-list" aria-label="Contact links">
+        <a class="social-link" href="mailto:hananthony1@gmail.com" aria-label="Email" title="Email">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+            <path d="m3 7 9 6 9-6"></path>
+          </svg>
+        </a>
+        <a class="social-link" href="https://github.com/han942" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+            <path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.6 9.6 0 0 1 12 6.84c.85 0 1.71.11 2.51.34 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"></path>
+          </svg>
+        </a>
+        <a class="social-link" href="https://www.linkedin.com/in/anthonyseunghan/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+            <path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14zM8.34 17.34V9.87H5.86v7.47h2.48zM7.1 8.85a1.44 1.44 0 1 0 0-2.88 1.44 1.44 0 0 0 0 2.88zm11.24 8.49v-4.1c0-2.19-1.17-3.21-2.73-3.21a2.36 2.36 0 0 0-2.13 1.18v-1.01h-2.48c.03.69 0 7.14 0 7.14h2.48v-3.99c0-.21.02-.43.08-.58.17-.43.56-.87 1.22-.87.86 0 1.21.65 1.21 1.61v3.83h2.35z"></path>
+          </svg>
+        </a>
+        <!-- EDIT: Replace with <a href="...">C.V</a> when cv.pdf is ready. -->
+        <span class="social-link cv-link" aria-disabled="true" title="C.V (Coming soon)">C.V</span>
       </div>
 
-      <div class="sidebar__contact">
-        <span class="sidebar__label">Contact</span>
-        <ul class="contact-list">
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <rect x="2" y="4" width="20" height="16" rx="2"></rect>
-              <path d="M22 6l-10 7L2 6"></path>
-            </svg>
-            <a href="mailto:hananthony1@gmail.com">hananthony1@gmail.com</a>
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.6 9.6 0 0 1 12 6.84c.85 0 1.71.11 2.51.34 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"></path>
-            </svg>
-            <a href="https://github.com/han942" target="_blank" rel="noopener noreferrer">GitHub</a>
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14zM8.34 17.34V9.87H5.86v7.47h2.48zM7.1 8.85a1.44 1.44 0 1 0 0-2.88 1.44 1.44 0 0 0 0 2.88zm11.24 8.49v-4.1c0-2.19-1.17-3.21-2.73-3.21a2.36 2.36 0 0 0-2.13 1.18v-1.01h-2.48c.03.69 0 7.14 0 7.14h2.48v-3.99c0-.21.02-.43.08-.58.17-.43.56-.87 1.22-.87.86 0 1.21.65 1.21 1.61v3.83h2.35z"></path>
-            </svg>
-            <a href="https://www.linkedin.com/in/anthonyseunghan/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-              <path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"></path>
-            </svg>
-            <!-- EDIT: Replace with <a href="...">C.V</a> when cv.pdf is ready. -->
-            <span class="contact-list__muted" aria-disabled="true">C.V (soon)</span>
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 1 1 18 0z"></path>
-              <circle cx="12" cy="10" r="3"></circle>
-            </svg>
-            <span class="contact-list__muted">Atlanta, GA</span>
-          </li>
-        </ul>
-      </div>
-
-      <nav class="sidebar__nav" aria-label="Section navigation">
-        <span class="sidebar__label">Sections</span>
-        <div class="sidebar__nav-list">
-          <a class="sidebar__nav-link is-active" href="#about">About</a>
-          <a class="sidebar__nav-link" href="#education">Education</a>
-          <a class="sidebar__nav-link" href="#experience">Work Experience</a>
-          <a class="sidebar__nav-link" href="#projects">Research &amp; Projects</a>
-          <a class="sidebar__nav-link" href="#hackathons">Hackathons</a>
+      <nav class="rail-nav" aria-label="Page sections">
+        <div class="rail-nav__list">
+          <a class="rail-nav__link is-active" href="#about">About Me</a>
+          <a class="rail-nav__link" href="#education">Education</a>
+          <a class="rail-nav__link" href="#experience">Work Experience</a>
+          <a class="rail-nav__link" href="#projects">Projects</a>
+          <a class="rail-nav__link" href="#hackathons">Hackathon</a>
         </div>
       </nav>
 
-      <div class="sidebar__util">
-        <nav class="lang-switch" aria-label="Language selection">
-          <a class="lang-opt" href="./" lang="en" hreflang="en" aria-current="page">EN</a>
-          <span class="lang-switch__sep" aria-hidden="true">|</span>
-          <a class="lang-opt" href="kr/" lang="ko" hreflang="ko">KR</a>
-        </nav>
-        <button id="theme-toggle" class="icon-btn js-theme-toggle" type="button" aria-label="Toggle dark mode">
-          <svg class="icon-moon" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true">
-            <path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path>
-          </svg>
-          <svg class="icon-sun" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true">
-            <circle cx="12" cy="12" r="4.2" fill="currentColor"></circle>
-            <g stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
-              <path d="M12 2.5v2.2M12 19.3v2.2M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6"></path>
-            </g>
-          </svg>
-        </button>
+      <div class="rail-controls-slot" id="rail-controls-slot">
+        <div class="site-controls">
+          <nav class="lang-switch" aria-label="Language selection">
+            <a class="lang-opt" href="./" lang="en" hreflang="en" aria-current="page">EN</a>
+            <span class="lang-switch__sep" aria-hidden="true">|</span>
+            <a class="lang-opt" href="kr/" lang="ko" hreflang="ko">KR</a>
+          </nav>
+          <button class="icon-btn js-theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+            <svg class="icon-moon" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true">
+              <path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path>
+            </svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true">
+              <circle cx="12" cy="12" r="4.2" fill="currentColor"></circle>
+              <g stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+                <path d="M12 2.5v2.2M12 19.3v2.2M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6"></path>
+              </g>
+            </svg>
+          </button>
+        </div>
       </div>
     </aside>
 
-    <!-- ====================== RIGHT CONTENT COLUMN ====================== -->
-    <main class="content">
+    <!-- RIGHT READING COLUMN (<= 720px) -->
+    <main class="main-col">
 
-      <!-- ABOUT -->
-      <section id="about" class="section">
-        <div class="section-header">
-          <h2 class="section-title">About</h2>
+      <!-- ABOUT ME -->
+      <section id="about" class="block">
+        <h2 class="section-title">About Me</h2>
+
+        <div class="mobile-intro">
+          <img class="mobile-intro__avatar" src="assets/images/anthony_image.jpg" alt="Portrait of Anthony Han" width="64" height="64">
+          <div class="mobile-intro__info">
+            <p class="mobile-intro__role">Ex-AI Engineer Intern @ IBM · Mechanical Energy Engineering @ CAU</p>
+            <p class="mobile-intro__location">
+              <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 1 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>Atlanta, GA</span>
+            </p>
+            <div class="mobile-intro__social" aria-label="Contact links">
+              <a class="social-link" href="mailto:hananthony1@gmail.com" aria-label="Email" title="Email">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                  <path d="m3 7 9 6 9-6"></path>
+                </svg>
+              </a>
+              <a class="social-link" href="https://github.com/han942" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.6 9.6 0 0 1 12 6.84c.85 0 1.71.11 2.51.34 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"></path>
+                </svg>
+              </a>
+              <a class="social-link" href="https://www.linkedin.com/in/anthonyseunghan/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14zM8.34 17.34V9.87H5.86v7.47h2.48zM7.1 8.85a1.44 1.44 0 1 0 0-2.88 1.44 1.44 0 0 0 0 2.88zm11.24 8.49v-4.1c0-2.19-1.17-3.21-2.73-3.21a2.36 2.36 0 0 0-2.13 1.18v-1.01h-2.48c.03.69 0 7.14 0 7.14h2.48v-3.99c0-.21.02-.43.08-.58.17-.43.56-.87 1.22-.87.86 0 1.21.65 1.21 1.61v3.83h2.35z"></path>
+                </svg>
+              </a>
+              <span class="social-link cv-link" aria-disabled="true" title="C.V (Coming soon)">C.V</span>
+            </div>
+          </div>
         </div>
-        <div class="bio">
+
+        <div class="about-text">
           <p>
             I am an undergraduate student at <a href="https://neweng.cau.ac.kr/index.do" target="_blank" rel="noopener noreferrer">Chung-Ang University</a>, majoring in
             <a href="https://www.cau.ac.kr/cms/FR_CON/index.do?CONTENTS_NO=5&amp;MENU_ID=1030&amp;P_TAB_NO=5&amp;TAB_NO=0" target="_blank" rel="noopener noreferrer">Mechanical Energy Engineering</a>. My interests center on <strong>Data Science</strong>, <strong>AI agents</strong>, and <strong>Recommendation Systems</strong>, while exploring ways to integrate those areas with my mechanical and energy engineering background.
@@ -165,314 +170,386 @@
             Previously, I worked as an AI Engineer Intern at <strong>IBM</strong>, developing multi-agent workflows and AI-powered custom IT asset management (ITAM) dashboards grounded in IBM Instana observability data.
           </p>
         </div>
+
+        <p class="about-focus">
+          <span class="about-focus__label">Interests</span>
+          Data Science · AI Agents · Recommendation Systems · LLM Personalization
+        </p>
       </section>
 
       <!-- EDUCATION -->
-      <section id="education" class="section">
-        <div class="section-header">
-          <h2 class="section-title">Education</h2>
-        </div>
-        <ul class="academic-list">
-          <li>
-            <div class="item-head">
-              <span class="item-title">B.E. in Mechanical Energy Engineering</span>
-              <span class="pill-row">
-                <span class="pill pill--green">GPA 4.1 / 4.5</span>
-                <span class="pill pill--green">Dean's List (Spring '26 · 1st of Class)</span>
-              </span>
+      <section id="education" class="block">
+        <h2 class="section-title">Education</h2>
+
+        <div class="edu-list">
+          <article class="card">
+            <div class="card__head">
+              <div class="card__identity">
+                <h3 class="card__title">Chung-Ang University</h3>
+                <p class="card__sub">B.E. · Mechanical Energy Engineering</p>
+                <p class="card__loc">
+                  <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 1 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                  <span>Seoul, Korea</span>
+                </p>
+              </div>
+              <span class="card__date-pill">Mar. 2021 – Feb. 2027 (Expected)</span>
             </div>
-            <p class="item-org">Chung-Ang University</p>
-            <p class="item-meta">Seoul, Korea · Mar. 2021 – Feb. 2027 (Expected)</p>
-            <p class="item-coursework"><strong>Coursework:</strong> Linear Algebra, Computer Programming, Data Structures, Databases, Data Processing &amp; Analysis</p>
-          </li>
-        </ul>
+
+            <dl class="edu-rows">
+              <div class="edu-row">
+                <dt>Degree</dt>
+                <dd>Bachelor of Engineering (B.E.)</dd>
+              </div>
+              <div class="edu-row">
+                <dt>GPA</dt>
+                <dd><strong>4.1 / 4.5</strong></dd>
+              </div>
+              <div class="edu-row">
+                <dt>Coursework</dt>
+                <dd>Linear Algebra, Computer Programming, Data Structures, Databases, Data Processing &amp; Analysis</dd>
+              </div>
+              <div class="edu-row">
+                <dt>Awards</dt>
+                <dd>Dean's List (Spring '26 · 1st of Class)</dd>
+              </div>
+            </dl>
+          </article>
+        </div>
       </section>
 
       <!-- WORK EXPERIENCE -->
-      <section id="experience" class="section">
-        <div class="section-header">
-          <h2 class="section-title">Work Experience</h2>
-        </div>
-        <ul class="academic-list">
-          <li>
-            <div class="item-head">
-              <span class="item-title">AI Engineer Intern, Client Engineering Team</span>
-              <span class="pill pill--gray">Industry</span>
+      <section id="experience" class="block">
+        <h2 class="section-title">Work Experience</h2>
+
+        <div class="exp-list">
+          <!-- IBM -->
+          <article class="card card--exp">
+            <div class="card__head">
+              <div class="card__identity">
+                <h3 class="card__title">IBM</h3>
+                <p class="card__sub">AI Engineer Intern, Client Engineering Team</p>
+                <p class="card__loc">
+                  <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 1 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                  <span>Seoul, Korea</span>
+                </p>
+              </div>
+              <span class="card__date-pill">Jul. 2026 – Sep. 2026</span>
             </div>
-            <p class="item-org">IBM</p>
-            <p class="item-meta">Seoul, Korea · Jul. 2026 – Sep. 2026</p>
-            <ul class="exp-bullets">
+
+            <ul class="experience-items">
               <li>
-                <strong>Multi-AI Agent System for Enterprise Applications:</strong> Built RAG-powered multi-agent workflows and automated trace-based <strong>LLM-as-a-judge</strong> evaluations to standardize agent performance assessment.
+                <h4 class="experience-item__title">Multi-AI Agent System for Enterprise Applications</h4>
+                <p class="experience-item__summary">
+                  Built RAG-powered multi-agent workflows and automated trace-based <strong>LLM-as-a-judge</strong> evaluations to standardize agent performance assessment.
+                </p>
               </li>
               <li>
-                <strong>IT Asset Management Dashboard Development:</strong> Built an IBM Instana-based dashboard for <strong>2+ client PoCs</strong> and product implementations; batch API requests cut initial loading time by <strong>over 90%</strong> and asset collection time by <strong>over 40%</strong>.
+                <h4 class="experience-item__title">IT Asset Management Dashboard Development</h4>
+                <p class="experience-item__summary">
+                  Built an IBM Instana-based dashboard for <strong>2+ client PoCs</strong> and product implementations; batch API requests cut initial loading time by <strong>over 90%</strong> and asset collection time by <strong>over 40%</strong>.
+                </p>
               </li>
               <li>
-                <strong>Technical Seminars &amp; Conferences:</strong> Presented IBM software solutions to <strong>10+ client representatives</strong>, arranging follow-up product adoption meetings.
-              </li>
-            </ul>
-            <details class="disclosure">
-              <summary>
-                <svg class="disclosure__chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M6 3.5L10.5 8 6 12.5"></path>
-                </svg>
-                <span>Conferences &amp; Seminars (3)</span>
-              </summary>
-              <div class="disclosure__box">
-                <ul class="disclosure__list">
+                <h4 class="experience-item__title">Technical Seminars &amp; Conferences</h4>
+                <p class="experience-item__summary">
+                  Presented IBM software solutions to <strong>10+ client representatives</strong>, arranging follow-up product adoption meetings.
+                </p>
+                <ul class="experience-events">
                   <li>
                     <a href="https://events.linuxfoundation.org/archive/2026/open-source-summit-korea/" target="_blank" rel="noopener noreferrer">Open Source Summit Korea 2026</a>
-                    <span class="disclosure__date">· Aug. 11–12, 2026 · The Linux Foundation</span>
+                    <span class="experience-event__meta">Aug. 11–12, 2026 · The Linux Foundation</span>
                   </li>
                   <li>
                     <a href="https://events.linuxfoundation.org/mcp-dev-summit-seoul/" target="_blank" rel="noopener noreferrer">MCP Dev Summit Seoul 2026</a>
-                    <span class="disclosure__date">· Aug. 13–14, 2026 · The Linux Foundation / AAIF</span>
+                    <span class="experience-event__meta">Aug. 13–14, 2026 · The Linux Foundation / AAIF</span>
                   </li>
                   <li>
                     <a href="https://www.ibm.com/kr-ko/think/videos" target="_blank" rel="noopener noreferrer">IBM AI Summit Korea 2026</a>
-                    <span class="disclosure__date">· Sep. 1, 2026 · IBM</span>
+                    <span class="experience-event__meta">Sep. 1, 2026 · IBM</span>
                   </li>
                 </ul>
-              </div>
-            </details>
-          </li>
-
-          <li>
-            <div class="item-head">
-              <span class="item-title">Research Intern</span>
-              <span class="pill pill--blue">Research Lab</span>
-            </div>
-            <p class="item-org"><a href="https://ecsl.cau.ac.kr/" target="_blank" rel="noopener noreferrer">CAU Energy Conversion System LAB (ECSL)</a></p>
-            <p class="item-meta">Seoul, Korea · Jul. 2025 – Oct. 2025</p>
-            <ul class="exp-bullets">
-              <li>
-                <strong>Coal-Fired Power Plant to Sustainable AI Data Centers:</strong> Reviewed the technical feasibility of repurposing a retired coal-fired power plant as AI data centers and analyzed <a href="https://engineering.fb.com/2018/06/05/data-center-engineering/statepoint-liquid-cooling/" target="_blank" rel="noopener noreferrer">StatePoint Liquid Cooling (SPLC)</a> for energy-efficient thermal management.
-              </li>
-              <li>
-                <strong>Academic Activities:</strong> Reviewed <strong>5+ manuscripts</strong> submitted to <em>JMST</em> and attended seminars on data center cooling and future mobility energy systems.
               </li>
             </ul>
-            <details class="disclosure">
-              <summary>
-                <svg class="disclosure__chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M6 3.5L10.5 8 6 12.5"></path>
-                </svg>
-                <span>Workshops &amp; Seminars (2)</span>
-              </summary>
-              <div class="disclosure__box">
-                <ul class="disclosure__list">
+          </article>
+
+          <!-- ECSL -->
+          <article class="card card--exp">
+            <div class="card__head">
+              <div class="card__identity">
+                <h3 class="card__title"><a href="https://ecsl.cau.ac.kr/" target="_blank" rel="noopener noreferrer">CAU Energy Conversion System LAB (ECSL)</a></h3>
+                <p class="card__sub">Research Intern</p>
+                <p class="card__loc">
+                  <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 1 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                  <span>Seoul, Korea</span>
+                </p>
+              </div>
+              <span class="card__date-pill">Jul. 2025 – Oct. 2025</span>
+            </div>
+
+            <ul class="experience-items">
+              <li>
+                <h4 class="experience-item__title">Coal-Fired Power Plant to Sustainable AI Data Centers</h4>
+                <p class="experience-item__summary">
+                  Reviewed the technical feasibility of repurposing a retired coal-fired power plant as AI data centers and analyzed <a href="https://engineering.fb.com/2018/06/05/data-center-engineering/statepoint-liquid-cooling/" target="_blank" rel="noopener noreferrer">StatePoint Liquid Cooling (SPLC)</a> for energy-efficient thermal management.
+                </p>
+              </li>
+              <li>
+                <h4 class="experience-item__title">Academic Activities</h4>
+                <p class="experience-item__summary">
+                  Reviewed <strong>5+ manuscripts</strong> submitted to <em>JMST</em> and attended seminars on data center cooling and future mobility energy systems.
+                </p>
+                <ul class="experience-events">
                   <li>
                     <a href="https://ksme.or.kr/Conference/ConferenceView.asp?AC=3&amp;CODE=C320250703&amp;sub_param=4&amp;top_param=1" target="_blank" rel="noopener noreferrer">3rd Integrated Workshop on Electronics Cooling &amp; Thermal Management</a>
-                    <span class="disclosure__date">· Aug. 11–12, 2025 · THE PLAZA Seoul</span>
+                    <span class="experience-event__meta">Aug. 11–12, 2025 · THE PLAZA Seoul</span>
                   </li>
                   <li>
                     <a href="https://me.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98-%EB%B0%8F-%ED%96%89%EC%82%AC/?mod=document&amp;uid=21283" target="_blank" rel="noopener noreferrer">Future Mobility Energy Systems: Performance &amp; Safety</a>
-                    <span class="disclosure__date">· Oct. 22, 2025 · Seoul National University</span>
+                    <span class="experience-event__meta">Oct. 22, 2025 · Seoul National University</span>
                   </li>
                 </ul>
-              </div>
-            </details>
-          </li>
-        </ul>
+              </li>
+            </ul>
+          </article>
+        </div>
       </section>
 
       <!-- RESEARCH & PROJECTS -->
-      <section id="projects" class="section">
-        <div class="section-header">
+      <section id="projects" class="block">
+        <div class="section-heading">
           <h2 class="section-title">Research &amp; Projects</h2>
-          <a class="section-repo-link" href="https://github.com/han942/ai-ds-projects" target="_blank" rel="noopener noreferrer">GitHub: ai-ds-projects<span class="ext-arrow" aria-hidden="true">↗</span></a>
+          <a class="repo-badge" href="https://github.com/han942/ai-ds-projects" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true">
+              <path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.6 9.6 0 0 1 12 6.84c.85 0 1.71.11 2.51.34 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"></path>
+            </svg>
+            <span>ai-ds-projects</span>
+          </a>
         </div>
 
         <div class="filter-bar" role="tablist" aria-label="Filter research and projects by domain">
-          <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" data-filter="all">All <span class="filter-tab__count">(5)</span></button>
-          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="llm">LLM &amp; NLP <span class="filter-tab__count">(2)</span></button>
-          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="recsys">RecSys &amp; Data <span class="filter-tab__count">(2)</span></button>
-          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="systems">AI Platform <span class="filter-tab__count">(1)</span></button>
+          <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" aria-controls="projects-grid" data-filter="all">All <span class="filter-tab__count">(5)</span></button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" aria-controls="projects-grid" data-filter="llm">LLM &amp; NLP <span class="filter-tab__count">(2)</span></button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" aria-controls="projects-grid" data-filter="recsys">RecSys &amp; Data <span class="filter-tab__count">(2)</span></button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" aria-controls="projects-grid" data-filter="systems">AI Platform <span class="filter-tab__count">(1)</span></button>
         </div>
 
-        <ul class="academic-list pub-list">
-          <!-- 1. LLM personalization -->
-          <li data-cat="llm">
-            <div class="item-head">
-              <span class="item-title">LLM Personalization &amp; Evaluation via Activation Steering</span>
-              <span class="pill-row">
-                <span class="pill pill--blue">LLM &amp; NLP</span>
-                <span class="item-meta">Sep. – Nov. 2026</span>
-              </span>
+        <div id="projects-grid" class="projects-grid" role="tabpanel" data-active-filter="all">
+          <!-- Featured #1: LLM Personalization -->
+          <article class="card project-card project-card--featured" data-cat="llm">
+            <div class="card__head card__head--stacked">
+              <div class="card__eyebrow-row">
+                <span class="card__eyebrow-left">
+                  <span class="featured-tag">Featured</span>
+                  <span class="card__date-eyebrow">Sep. – Nov. 2026</span>
+                </span>
+                <span class="metric-pill">win 0.61</span>
+              </div>
+              <h3 class="card__title">LLM Personalization &amp; Evaluation via Activation Steering</h3>
             </div>
-            <p class="item-metric">1,500 PRISM users · 0.61 win rate (stated preference)</p>
-            <p class="item-summary">
+            <p class="card__desc">
               Evaluated training-free activation steering on <strong>Qwen3-4B</strong> and <strong>Llama-3.1-8B-Instruct</strong> using the <a href="https://arxiv.org/pdf/2404.16019" target="_blank" rel="noopener noreferrer">PRISM dataset</a> (1,500 users) with Jev (Perplexity Decider) and embedding evaluations. Survey-based steering aligned responses with stated preferences while preserving quality (<strong>0.61 win rate</strong> vs. prompt degradation), while root-cause diagnostics showed fixed per-user vectors did not improve revealed preference due to weak per-user signal.
             </p>
-            <div class="item-foot">
-              <span class="item-tech">Python · PyTorch · HuggingFace · Qwen3-4B · Llama-3.1-8B · OpenRouter · Perplexity Jev</span>
-              <span class="item-actions">
-                <a class="action-link" href="https://arxiv.org/pdf/2404.16019" target="_blank" rel="noopener noreferrer">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><path d="M14 2v6h6"></path></svg>
-                  Dataset
-                </a>
-              </span>
+            <div class="card__meta">
+              <div class="tech-list">
+                <span class="tech-pill">Python</span>
+                <span class="tech-pill">PyTorch</span>
+                <span class="tech-pill">HuggingFace</span>
+                <span class="tech-pill">Qwen3-4B</span>
+                <span class="tech-pill">Llama-3.1-8B</span>
+                <span class="tech-pill">OpenRouter</span>
+                <span class="tech-pill">Perplexity Jev</span>
+              </div>
+              <div class="card__links">
+                <a class="project-link" href="https://arxiv.org/pdf/2404.16019" target="_blank" rel="noopener noreferrer">Dataset<span class="ext-arrow" aria-hidden="true">↗</span></a>
+              </div>
             </div>
-          </li>
+          </article>
 
-          <!-- 2. Restaurant recommender -->
-          <li data-cat="recsys">
-            <div class="item-head">
-              <span class="item-title">Multi-Stage Restaurant Recommendation System</span>
-              <span class="pill-row">
-                <span class="pill pill--blue">RecSys &amp; Data</span>
-                <span class="pill pill--green">Ongoing</span>
-                <span class="item-meta">Dec. 2025 – Present</span>
-              </span>
+          <!-- 2. Restaurant Recommender -->
+          <article class="card project-card" data-cat="recsys">
+            <div class="card__head card__head--stacked">
+              <div class="card__eyebrow-row">
+                <span class="card__date-eyebrow">Dec. 2025 – Present</span>
+                <span class="metric-pill">90K+ · Ongoing</span>
+              </div>
+              <h3 class="card__title">Multi-Stage Restaurant Recommendation System</h3>
             </div>
-            <p class="item-metric">90K+ user experiences · Two-stage retrieval &amp; ranking pipeline</p>
-            <p class="item-summary">
+            <p class="card__desc">
               Developed a two-stage restaurant recommendation system using self-crawled data of over 90K+ user experiences, studying ways to improve personalized restaurant recommendation quality.
             </p>
-            <div class="item-foot">
-              <span class="item-tech">Python · PyTorch · PostgreSQL · MySQL · MLflow · Streamlit</span>
-              <span class="item-actions">
-                <a class="action-link" href="https://github.com/han942/ai-ds-projects/tree/main/projects/rating_recsys" target="_blank" rel="noopener noreferrer">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
-                  Code
-                </a>
-              </span>
+            <div class="card__meta">
+              <div class="tech-list">
+                <span class="tech-pill">Python</span>
+                <span class="tech-pill">PyTorch</span>
+                <span class="tech-pill">PostgreSQL</span>
+                <span class="tech-pill">MySQL</span>
+                <span class="tech-pill">MLflow</span>
+                <span class="tech-pill">Streamlit</span>
+              </div>
+              <div class="card__links">
+                <a class="project-link" href="https://github.com/han942/ai-ds-projects/tree/main/projects/rating_recsys" target="_blank" rel="noopener noreferrer">rating_recsys<span class="ext-arrow" aria-hidden="true">↗</span></a>
+              </div>
             </div>
-          </li>
+          </article>
 
-          <!-- 3. News simplification -->
-          <li data-cat="llm">
-            <div class="item-head">
-              <span class="item-title">News Simplification for Youth via LLM Fine-Tuning</span>
-              <span class="pill-row">
-                <span class="pill pill--blue">LLM &amp; NLP</span>
-                <span class="item-meta">Mar. – Jul. 2025</span>
-              </span>
+          <!-- 3. News Simplification -->
+          <article class="card project-card" data-cat="llm">
+            <div class="card__head card__head--stacked">
+              <div class="card__eyebrow-row">
+                <span class="card__date-eyebrow">Mar. – Jul. 2025</span>
+                <span class="metric-pill">75%+ fidelity</span>
+              </div>
+              <h3 class="card__title">News Simplification for Youth via LLM Fine-Tuning</h3>
             </div>
-            <p class="item-metric">15,894 Korean pairs · 75%+ numeric fidelity</p>
-            <p class="item-summary">
+            <p class="card__desc">
               Fine-tuned <a href="https://huggingface.co/google/gemma-3-1b-it" target="_blank" rel="noopener noreferrer">Gemma 3-1B</a> with QLoRA on <strong>15,894 Korean text pairs</strong> synthesized from <a href="https://www.korean.go.kr/front_eng/main.do" target="_blank" rel="noopener noreferrer">NIKL</a> using GPT-4o. Simplified news for younger readers while fully preserving the original numbers, amounts, and ratios in <strong>75%+ of samples</strong>.
             </p>
-            <div class="item-foot">
-              <span class="item-tech">Python · PyTorch · HuggingFace · Gemma 3-1B · TRL/PEFT</span>
-              <span class="item-actions">
-                <a class="action-link" href="https://github.com/han942/ai-ds-projects/tree/main/projects/NLP_Newspaper_CUAI" target="_blank" rel="noopener noreferrer">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
-                  Code
-                </a>
-              </span>
+            <div class="card__meta">
+              <div class="tech-list">
+                <span class="tech-pill">Python</span>
+                <span class="tech-pill">PyTorch</span>
+                <span class="tech-pill">HuggingFace</span>
+                <span class="tech-pill">Gemma 3-1B</span>
+                <span class="tech-pill">TRL/PEFT</span>
+              </div>
+              <div class="card__links">
+                <a class="project-link" href="https://github.com/han942/ai-ds-projects/tree/main/projects/NLP_Newspaper_CUAI" target="_blank" rel="noopener noreferrer">NLP_Newspaper_CUAI<span class="ext-arrow" aria-hidden="true">↗</span></a>
+              </div>
             </div>
-          </li>
+          </article>
 
-          <!-- 4. Hotel GEO diagnosis platform -->
-          <li data-cat="systems">
-            <div class="item-head">
-              <span class="item-title">URL-based AI Search Visibility (GEO) Diagnosis Platform for Hotels</span>
-              <span class="pill-row">
-                <span class="pill pill--gray">AI Platform</span>
-                <span class="item-meta">Dec. 2025 – Mar. 2026</span>
-              </span>
+          <!-- 4. Hotel GEO Diagnosis Platform -->
+          <article class="card project-card" data-cat="systems">
+            <div class="card__head card__head--stacked">
+              <div class="card__eyebrow-row">
+                <span class="card__date-eyebrow">Dec. 2025 – Mar. 2026</span>
+                <span class="metric-pill">10+ clients</span>
+              </div>
+              <h3 class="card__title">URL-based AI Search Visibility (GEO) Diagnosis Platform for Hotels</h3>
             </div>
-            <p class="item-metric">10+ prospective clients · Automated audit reports</p>
-            <p class="item-summary">
+            <p class="card__desc">
               Developed a URL-based <strong><a href="https://en.wikipedia.org/wiki/Generative_engine_optimization" target="_blank" rel="noopener noreferrer">GEO</a></strong> audit platform with <strong>Kaicore Corp</strong>, enabling <strong>10+ prospective clients</strong> to assess hotel websites and receive automated AI-search visibility reports. Built review crawlers and modernized the agency website's UI/UX and SEO/GEO settings using MCP workflows.
             </p>
-            <div class="item-foot">
-              <span class="item-tech">React · TypeScript · Vite · Tailwind CSS · Node.js · Playwright · SQLite · Resend · Docker</span>
+            <div class="card__meta">
+              <div class="tech-list">
+                <span class="tech-pill">React</span>
+                <span class="tech-pill">TypeScript</span>
+                <span class="tech-pill">Vite</span>
+                <span class="tech-pill">Tailwind CSS</span>
+                <span class="tech-pill">Node.js</span>
+                <span class="tech-pill">Playwright</span>
+                <span class="tech-pill">SQLite</span>
+                <span class="tech-pill">Resend</span>
+                <span class="tech-pill">Docker</span>
+              </div>
             </div>
-          </li>
+          </article>
 
-          <!-- 5. Global supermarket dashboard -->
-          <li data-cat="recsys">
-            <div class="item-head">
-              <span class="item-title">Global Supermarket Retail Loss &amp; Business Dashboard</span>
-              <span class="pill-row">
-                <span class="pill pill--blue">RecSys &amp; Data</span>
-                <span class="item-meta">Mar. 2025</span>
-              </span>
+          <!-- 5. Global Supermarket Dashboard -->
+          <article class="card project-card" data-cat="recsys">
+            <div class="card__head card__head--stacked">
+              <div class="card__eyebrow-row">
+                <span class="card__date-eyebrow">Mar. 2025</span>
+                <span class="metric-pill">50K+ orders</span>
+              </div>
+              <h3 class="card__title">Global Supermarket Retail Loss &amp; Business Dashboard</h3>
             </div>
-            <p class="item-metric">50K+ transactions · 3 margin improvement strategies</p>
-            <p class="item-summary">
+            <p class="card__desc">
               Analyzed customer, product, market, order, and shipping data from 50K+ global retail transactions, identified key drivers of financial losses, and proposed three business improvement strategies, including discount policy optimization and product portfolio management.
             </p>
-            <div class="item-foot">
-              <span class="item-tech">Python · Pandas · SciPy · Seaborn · MySQL · Vanilla JS</span>
-              <span class="item-actions">
-                <a class="action-link" href="https://github.com/han942/ai-ds-projects/tree/main/projects/Global_Supermarket_Analysis" target="_blank" rel="noopener noreferrer">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
-                  Code
-                </a>
-                <a class="action-link" href="projects/global-supermarket/dashboard.html" target="_blank" rel="noopener noreferrer">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
-                  Dashboard
-                </a>
-                <a class="action-link" href="https://github.com/han942/ai-ds-projects/blob/main/projects/Global_Supermarket_Analysis/Global_Supermarket_Analysis.pdf" target="_blank" rel="noopener noreferrer">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><path d="M14 2v6h6"></path></svg>
-                  Report
-                </a>
-              </span>
+            <div class="card__meta">
+              <div class="tech-list">
+                <span class="tech-pill">Python</span>
+                <span class="tech-pill">Pandas</span>
+                <span class="tech-pill">SciPy</span>
+                <span class="tech-pill">Seaborn</span>
+                <span class="tech-pill">MySQL</span>
+                <span class="tech-pill">Vanilla JS</span>
+              </div>
+              <div class="card__links">
+                <a class="project-link" href="https://github.com/han942/ai-ds-projects/tree/main/projects/Global_Supermarket_Analysis" target="_blank" rel="noopener noreferrer">Code<span class="ext-arrow" aria-hidden="true">↗</span></a>
+                <a class="project-link" href="projects/global-supermarket/dashboard.html" target="_blank" rel="noopener noreferrer">Dashboard<span class="ext-arrow" aria-hidden="true">↗</span></a>
+                <a class="project-link" href="https://github.com/han942/ai-ds-projects/blob/main/projects/Global_Supermarket_Analysis/Global_Supermarket_Analysis.pdf" target="_blank" rel="noopener noreferrer">Report<span class="ext-arrow" aria-hidden="true">↗</span></a>
+              </div>
             </div>
-          </li>
-        </ul>
+          </article>
+        </div>
       </section>
 
       <!-- HACKATHONS & HONORS -->
-      <section id="hackathons" class="section">
-        <div class="section-header">
-          <h2 class="section-title">Hackathons &amp; Honors</h2>
-        </div>
-        <ul class="academic-list">
-          <li>
-            <div class="item-head">
-              <span class="item-title"><a href="https://codex-community-korea.skysplit.chatgpt.site/en/hackathon/seoul-2026" target="_blank" rel="noopener noreferrer">Codex Community Hackathon</a> — Campus Mate</span>
-              <span class="pill-row">
-                <span class="pill pill--green">OpenAI · Top 5</span>
-                <span class="item-meta">Aug. 2026</span>
-              </span>
+      <section id="hackathons" class="block">
+        <h2 class="section-title">Hackathons &amp; Honors</h2>
+
+        <div class="hack-grid">
+          <article class="card">
+            <div class="card__head card__head--stacked">
+              <div class="card__eyebrow-row">
+                <span class="card__date-eyebrow">Aug. 2026</span>
+                <span class="metric-pill">OpenAI Top 5</span>
+              </div>
+              <h3 class="card__title"><a href="https://codex-community-korea.skysplit.chatgpt.site/en/hackathon/seoul-2026" target="_blank" rel="noopener noreferrer">Codex Community Hackathon</a> — Campus Mate</h3>
+              <p class="card__sub">AI-powered campus lunch pairing service</p>
             </div>
-            <p class="item-org">AI-powered campus lunch pairing service</p>
-            <p class="item-summary">
+            <p class="card__desc">
               Built a lunch matching service to connect students based on their interests using Express/TypeScript. Selected as one of the <strong>Top 5</strong> services at a hackathon hosted by OpenAI.
             </p>
-            <div class="item-foot">
-              <span class="item-tech">React · TypeScript · Vite · Express · PostgreSQL · Supabase Auth · Docker Compose</span>
-              <span class="item-actions">
-                <a class="action-link" href="https://campusmate.site" target="_blank" rel="noopener noreferrer">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polygon points="10 8 16 12 10 16 10 8"></polygon></svg>
-                  Live Demo
-                </a>
-                <a class="action-link" href="https://github.com/han942/codex-hackathon" target="_blank" rel="noopener noreferrer">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
-                  Code
-                </a>
-              </span>
+            <div class="card__meta">
+              <div class="tech-list">
+                <span class="tech-pill">React</span>
+                <span class="tech-pill">TypeScript</span>
+                <span class="tech-pill">Vite</span>
+                <span class="tech-pill">Express</span>
+                <span class="tech-pill">PostgreSQL</span>
+                <span class="tech-pill">Supabase Auth</span>
+                <span class="tech-pill">Docker Compose</span>
+              </div>
+              <div class="card__links">
+                <a class="project-link" href="https://campusmate.site" target="_blank" rel="noopener noreferrer">Live Demo<span class="ext-arrow" aria-hidden="true">↗</span></a>
+                <a class="project-link" href="https://github.com/han942/codex-hackathon" target="_blank" rel="noopener noreferrer">codex-hackathon<span class="ext-arrow" aria-hidden="true">↗</span></a>
+              </div>
             </div>
-          </li>
+          </article>
 
-          <li>
-            <div class="item-head">
-              <span class="item-title">Fraudulent Account Detection with Ensemble Learning</span>
-              <span class="pill-row">
-                <span class="pill pill--green">1st Place (Grand Prize)</span>
-                <span class="pill pill--gray">+20% AP</span>
-                <span class="item-meta">May 2025</span>
-              </span>
+          <article class="card">
+            <div class="card__head card__head--stacked">
+              <div class="card__eyebrow-row">
+                <span class="card__date-eyebrow">May 2025</span>
+                <span class="metric-pill">1st · +20% AP</span>
+              </div>
+              <h3 class="card__title">Fraudulent Account Detection with Ensemble Learning</h3>
+              <p class="card__sub">Internal data competition</p>
             </div>
-            <p class="item-org">Internal data competition</p>
-            <p class="item-summary">
+            <p class="card__desc">
               Led the team to <strong>1st Place (Grand Prize)</strong> with a stacked XGBoost/CatBoost ensemble and Optuna tuning, improving <strong>Average Precision (AP) by over 20%</strong> against the baseline.
             </p>
-            <div class="item-foot">
-              <span class="item-tech">Python · XGBoost · CatBoost · Optuna</span>
+            <div class="card__meta">
+              <div class="tech-list">
+                <span class="tech-pill">Python</span>
+                <span class="tech-pill">XGBoost</span>
+                <span class="tech-pill">CatBoost</span>
+                <span class="tech-pill">Optuna</span>
+              </div>
             </div>
-          </li>
-        </ul>
+          </article>
+        </div>
       </section>
 
       <footer class="footer">
-        <span>© <span id="year">2026</span> Anthony Han.</span>
-        <span>Last updated: Dec 2026</span>
+        <span>© <span id="year">2026</span> Anthony Han</span>
+        <span class="footer__right">
+          <a href="specific/">Full CV<span class="ext-arrow" aria-hidden="true">↗</span></a>
+          <span class="footer__sep" aria-hidden="true">·</span>
+          <span>Last updated: Dec 2026</span>
+        </span>
       </footer>
     </main>
   </div>

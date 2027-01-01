@@ -22,9 +22,9 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230F4C81'/%3E%3Ctext x='16' y='21.5' text-anchor='middle' font-family='Lato,Arial,sans-serif' font-size='18' font-weight='900' fill='%23FFFFFF'%3EA%3C/text%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6fab'/%3E%3Ctext x='16' y='21.5' text-anchor='middle' font-family='Pretendard,Inter,Arial,sans-serif' font-size='18' font-weight='700' fill='%23ffffff'%3EA%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="../assets/css/main.css">
 
   <script>
@@ -38,126 +38,131 @@
 </head>
 
 <body>
-  <!-- =================== MOBILE / TABLET STICKY BAR ===================== -->
-  <header class="mobile-topbar">
-    <nav class="mobile-nav" aria-label="섹션 탐색">
+  <!-- =================== MOBILE STICKY BAR (< 760px) =================== -->
+  <header class="mobile-bar">
+    <div class="mobile-bar__top">
+      <a class="mobile-brand" href="#about">한승원</a>
+      <div class="mobile-controls-slot" id="mobile-controls-slot"></div>
+    </div>
+    <nav class="mobile-bar__nav" aria-label="섹션 탐색">
       <a class="mobile-nav__link is-active" href="#about">소개</a>
       <a class="mobile-nav__link" href="#education">학력</a>
       <a class="mobile-nav__link" href="#experience">경력</a>
       <a class="mobile-nav__link" href="#projects">연구 · 프로젝트</a>
       <a class="mobile-nav__link" href="#hackathons">해커톤</a>
     </nav>
-    <div class="mobile-actions">
-      <nav class="lang-switch" aria-label="언어 선택">
-        <a class="lang-opt" href="../" lang="en" hreflang="en">EN</a>
-        <span class="lang-switch__sep" aria-hidden="true">|</span>
-        <a class="lang-opt" href="../kr/" lang="ko" hreflang="ko" aria-current="page">KR</a>
-      </nav>
-      <button id="theme-toggle-mobile" class="icon-btn js-theme-toggle" type="button" aria-label="다크 모드 전환">
-        <svg class="icon-moon" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true">
-          <path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path>
-        </svg>
-        <svg class="icon-sun" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true">
-          <circle cx="12" cy="12" r="4.2" fill="currentColor"></circle>
-          <g stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
-            <path d="M12 2.5v2.2M12 19.3v2.2M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6"></path>
-          </g>
-        </svg>
-      </button>
-    </div>
   </header>
 
-  <!-- ========================= TWO-COLUMN SHELL ========================= -->
-  <div class="layout">
+  <!-- ============================== SHELL ============================== -->
+  <div class="shell">
 
-    <!-- ======================= LEFT STICKY SIDEBAR ====================== -->
-    <aside class="sidebar">
-      <div class="sidebar__profile">
-        <img class="sidebar__avatar" src="../assets/images/anthony_image.jpg" alt="한승원 프로필 사진" width="160" height="160">
-        <h1 class="sidebar__name">한승원</h1>
-        <p class="sidebar__role">Ex-AI Engineer Intern @ IBM<br>CAU Mechanical Energy Eng.</p>
+    <!-- STICKY LEFT RAIL (>= 760px) -->
+    <aside class="left-rail" aria-label="프로필 및 섹션 탐색">
+      <h1 class="rail-name"><a href="#about">한승원</a></h1>
+      <img class="rail-avatar" src="../assets/images/anthony_image.jpg" alt="한승원 프로필 사진" width="104" height="104">
+      <p class="rail-role">Ex-AI Engineer Intern @ IBM<br>중앙대학교 에너지시스템공학부 발전기계 전공</p>
+      <p class="rail-location">
+        <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 1 1 18 0z"></path>
+          <circle cx="12" cy="10" r="3"></circle>
+        </svg>
+        <span>Seoul, KR</span>
+      </p>
+
+      <div class="social-list" aria-label="연락처 링크">
+        <a class="social-link" href="mailto:hananthony1@gmail.com" aria-label="Email" title="Email">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+            <path d="m3 7 9 6 9-6"></path>
+          </svg>
+        </a>
+        <a class="social-link" href="https://github.com/han942" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+            <path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.6 9.6 0 0 1 12 6.84c.85 0 1.71.11 2.51.34 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"></path>
+          </svg>
+        </a>
+        <a class="social-link" href="https://www.linkedin.com/in/anthonyseunghan/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+            <path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14zM8.34 17.34V9.87H5.86v7.47h2.48zM7.1 8.85a1.44 1.44 0 1 0 0-2.88 1.44 1.44 0 0 0 0 2.88zm11.24 8.49v-4.1c0-2.19-1.17-3.21-2.73-3.21a2.36 2.36 0 0 0-2.13 1.18v-1.01h-2.48c.03.69 0 7.14 0 7.14h2.48v-3.99c0-.21.02-.43.08-.58.17-.43.56-.87 1.22-.87.86 0 1.21.65 1.21 1.61v3.83h2.35z"></path>
+          </svg>
+        </a>
+        <!-- EDIT: cv.pdf가 준비되면 <a href="...">C.V</a>로 교체해 주세요. -->
+        <span class="social-link cv-link" aria-disabled="true" title="C.V (준비 중)">C.V</span>
       </div>
 
-      <div class="sidebar__contact">
-        <span class="sidebar__label">연락처</span>
-        <ul class="contact-list">
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <rect x="2" y="4" width="20" height="16" rx="2"></rect>
-              <path d="M22 6l-10 7L2 6"></path>
-            </svg>
-            <a href="mailto:hananthony1@gmail.com">hananthony1@gmail.com</a>
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.6 9.6 0 0 1 12 6.84c.85 0 1.71.11 2.51.34 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"></path>
-            </svg>
-            <a href="https://github.com/han942" target="_blank" rel="noopener noreferrer">GitHub</a>
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14zM8.34 17.34V9.87H5.86v7.47h2.48zM7.1 8.85a1.44 1.44 0 1 0 0-2.88 1.44 1.44 0 0 0 0 2.88zm11.24 8.49v-4.1c0-2.19-1.17-3.21-2.73-3.21a2.36 2.36 0 0 0-2.13 1.18v-1.01h-2.48c.03.69 0 7.14 0 7.14h2.48v-3.99c0-.21.02-.43.08-.58.17-.43.56-.87 1.22-.87.86 0 1.21.65 1.21 1.61v3.83h2.35z"></path>
-            </svg>
-            <a href="https://www.linkedin.com/in/anthonyseunghan/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-              <path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"></path>
-            </svg>
-            <!-- EDIT: cv.pdf가 준비되면 <a href="...">C.V</a>로 교체해 주세요. -->
-            <span class="contact-list__muted" aria-disabled="true">C.V (준비 중)</span>
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 1 1 18 0z"></path>
-              <circle cx="12" cy="10" r="3"></circle>
-            </svg>
-            <span class="contact-list__muted">Seoul, KR</span>
-          </li>
-        </ul>
-      </div>
-
-      <nav class="sidebar__nav" aria-label="섹션 목차">
-        <span class="sidebar__label">구성</span>
-        <div class="sidebar__nav-list">
-          <a class="sidebar__nav-link is-active" href="#about">소개</a>
-          <a class="sidebar__nav-link" href="#education">학력</a>
-          <a class="sidebar__nav-link" href="#experience">경력</a>
-          <a class="sidebar__nav-link" href="#projects">연구 · 프로젝트</a>
-          <a class="sidebar__nav-link" href="#hackathons">해커톤</a>
+      <nav class="rail-nav" aria-label="페이지 섹션">
+        <div class="rail-nav__list">
+          <a class="rail-nav__link is-active" href="#about">소개</a>
+          <a class="rail-nav__link" href="#education">학력</a>
+          <a class="rail-nav__link" href="#experience">경력</a>
+          <a class="rail-nav__link" href="#projects">연구 · 프로젝트</a>
+          <a class="rail-nav__link" href="#hackathons">해커톤</a>
         </div>
       </nav>
 
-      <div class="sidebar__util">
-        <nav class="lang-switch" aria-label="언어 선택">
-          <a class="lang-opt" href="../" lang="en" hreflang="en">EN</a>
-          <span class="lang-switch__sep" aria-hidden="true">|</span>
-          <a class="lang-opt" href="../kr/" lang="ko" hreflang="ko" aria-current="page">KR</a>
-        </nav>
-        <button id="theme-toggle" class="icon-btn js-theme-toggle" type="button" aria-label="다크 모드 전환">
-          <svg class="icon-moon" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true">
-            <path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path>
-          </svg>
-          <svg class="icon-sun" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true">
-            <circle cx="12" cy="12" r="4.2" fill="currentColor"></circle>
-            <g stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
-              <path d="M12 2.5v2.2M12 19.3v2.2M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6"></path>
-            </g>
-          </svg>
-        </button>
+      <div class="rail-controls-slot" id="rail-controls-slot">
+        <div class="site-controls">
+          <nav class="lang-switch" aria-label="언어 선택">
+            <a class="lang-opt" href="../" lang="en" hreflang="en">EN</a>
+            <span class="lang-switch__sep" aria-hidden="true">|</span>
+            <a class="lang-opt" href="../kr/" lang="ko" hreflang="ko" aria-current="page">KR</a>
+          </nav>
+          <button class="icon-btn js-theme-toggle" type="button" aria-label="다크 모드로 전환" aria-pressed="false">
+            <svg class="icon-moon" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true">
+              <path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path>
+            </svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true">
+              <circle cx="12" cy="12" r="4.2" fill="currentColor"></circle>
+              <g stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+                <path d="M12 2.5v2.2M12 19.3v2.2M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6"></path>
+              </g>
+            </svg>
+          </button>
+        </div>
       </div>
     </aside>
 
-    <!-- ====================== RIGHT CONTENT COLUMN ====================== -->
-    <main class="content">
+    <!-- RIGHT READING COLUMN (<= 720px) -->
+    <main class="main-col">
 
-      <!-- ABOUT -->
-      <section id="about" class="section">
-        <div class="section-header">
-          <h2 class="section-title">소개</h2>
+      <!-- ABOUT ME -->
+      <section id="about" class="block">
+        <h2 class="section-title">소개</h2>
+
+        <div class="mobile-intro">
+          <img class="mobile-intro__avatar" src="../assets/images/anthony_image.jpg" alt="한승원 프로필 사진" width="64" height="64">
+          <div class="mobile-intro__info">
+            <p class="mobile-intro__role">Ex-AI Engineer Intern @ IBM · 중앙대학교 에너지시스템공학부 발전기계 전공</p>
+            <p class="mobile-intro__location">
+              <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 1 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>Seoul, KR</span>
+            </p>
+            <div class="mobile-intro__social" aria-label="연락처 링크">
+              <a class="social-link" href="mailto:hananthony1@gmail.com" aria-label="Email" title="Email">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                  <path d="m3 7 9 6 9-6"></path>
+                </svg>
+              </a>
+              <a class="social-link" href="https://github.com/han942" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.6 9.6 0 0 1 12 6.84c.85 0 1.71.11 2.51.34 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"></path>
+                </svg>
+              </a>
+              <a class="social-link" href="https://www.linkedin.com/in/anthonyseunghan/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14zM8.34 17.34V9.87H5.86v7.47h2.48zM7.1 8.85a1.44 1.44 0 1 0 0-2.88 1.44 1.44 0 0 0 0 2.88zm11.24 8.49v-4.1c0-2.19-1.17-3.21-2.73-3.21a2.36 2.36 0 0 0-2.13 1.18v-1.01h-2.48c.03.69 0 7.14 0 7.14h2.48v-3.99c0-.21.02-.43.08-.58.17-.43.56-.87 1.22-.87.86 0 1.21.65 1.21 1.61v3.83h2.35z"></path>
+                </svg>
+              </a>
+              <span class="social-link cv-link" aria-disabled="true" title="C.V (준비 중)">C.V</span>
+            </div>
+          </div>
         </div>
-        <div class="bio">
+
+        <div class="about-text">
           <p>
             저는 현재 <a href="https://www.cau.ac.kr/" target="_blank" rel="noopener noreferrer">중앙대학교</a> 에너지시스템공학부에서 발전기계 전공을 공부하고 있는 한승원입니다. <strong>데이터 사이언스</strong>, <strong>AI 에이전트 개발</strong>, <strong>추천 시스템</strong> 분야에 관심이 있으며, 동시에 AI·Data Science 기술을 기계공학 지식과 접목하는 데 흥미를 가지고 있습니다.
           </p>
@@ -165,322 +170,396 @@
             이전에 <strong>IBM</strong>에서 AI Engineer Intern으로 근무하며 Multi-Scale AI Agent를 개발·평가하고, IBM Instana에서 감지한 CI 정보를 토대로 기업용 IT 자산관리(ITAM) 대시보드를 개발한 경험이 있습니다.
           </p>
         </div>
+
+        <p class="about-focus">
+          <span class="about-focus__label">관심 분야</span>
+          데이터 사이언스 · AI 에이전트 · 추천 시스템 · LLM 개인화
+        </p>
       </section>
 
       <!-- EDUCATION -->
-      <section id="education" class="section">
-        <div class="section-header">
-          <h2 class="section-title">학력</h2>
-        </div>
-        <ul class="academic-list">
-          <li>
-            <div class="item-head">
-              <span class="item-title">공학사 (B.E.) · 에너지시스템공학부 발전기계 전공</span>
-              <span class="pill-row">
-                <span class="pill pill--green">GPA 4.1 / 4.5</span>
-                <span class="pill pill--green">Dean's List (2026-1 · 학년 수석)</span>
-              </span>
-            </div>
-            <p class="item-org">중앙대학교</p>
-            <p class="item-meta">Seoul, Korea · 2021. 3 – 2027. 2 (졸업 예정)</p>
-            <p class="item-coursework"><strong>핵심 수강과목:</strong> 컴퓨터 프로그래밍, 통계학, 자료구조, 데이터베이스, 데이터처리 및 분석</p>
-          </li>
+      <section id="education" class="block">
+        <h2 class="section-title">학력</h2>
 
-          <li>
-            <div class="item-head">
-              <span class="item-title">자율형 사립고 · 자연계</span>
+        <div class="edu-list">
+          <article class="card">
+            <div class="card__head">
+              <div class="card__identity">
+                <h3 class="card__title">중앙대학교</h3>
+                <p class="card__sub">공학사 (B.E.) · 에너지시스템공학부 발전기계 전공</p>
+                <p class="card__loc">
+                  <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 1 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                  <span>Seoul, Korea</span>
+                </p>
+              </div>
+              <span class="card__date-pill">2021. 3 – 2027. 2 (예정)</span>
             </div>
-            <p class="item-org">중동고등학교</p>
-            <p class="item-meta">Seoul, Korea · 2018. 3 – 2021. 2</p>
-          </li>
-        </ul>
+
+            <dl class="edu-rows">
+              <div class="edu-row">
+                <dt>학위</dt>
+                <dd>공학사 (B.E.)</dd>
+              </div>
+              <div class="edu-row">
+                <dt>학점</dt>
+                <dd><strong>4.1 / 4.5</strong></dd>
+              </div>
+              <div class="edu-row">
+                <dt>수강과목</dt>
+                <dd>컴퓨터 프로그래밍, 통계학, 자료구조, 데이터베이스, 데이터처리 및 분석</dd>
+              </div>
+              <div class="edu-row">
+                <dt>수상</dt>
+                <dd>Dean's List (2026-1 · 학년 수석)</dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="card card--compact">
+            <div class="card__head">
+              <div class="card__identity">
+                <h3 class="card__title">중동고등학교</h3>
+                <p class="card__sub">자율형 사립고 · 자연계 · Seoul, Korea</p>
+              </div>
+              <span class="card__date-pill">2018. 3 – 2021. 2</span>
+            </div>
+          </article>
+        </div>
       </section>
 
       <!-- WORK EXPERIENCE -->
-      <section id="experience" class="section">
-        <div class="section-header">
-          <h2 class="section-title">경력</h2>
-        </div>
-        <ul class="academic-list">
-          <li>
-            <div class="item-head">
-              <span class="item-title">AI Engineer Intern, Client Engineering Team</span>
-              <span class="pill pill--gray">Industry</span>
+      <section id="experience" class="block">
+        <h2 class="section-title">경력</h2>
+
+        <div class="exp-list">
+          <!-- IBM -->
+          <article class="card card--exp">
+            <div class="card__head">
+              <div class="card__identity">
+                <h3 class="card__title">IBM</h3>
+                <p class="card__sub">AI Engineer Intern, Client Engineering Team</p>
+                <p class="card__loc">
+                  <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 1 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                  <span>Seoul, Korea</span>
+                </p>
+              </div>
+              <span class="card__date-pill">2026. 7 – 2026. 9</span>
             </div>
-            <p class="item-org">IBM</p>
-            <p class="item-meta">Seoul, Korea · 2026. 7 – 2026. 9</p>
-            <ul class="exp-bullets">
+
+            <ul class="experience-items">
               <li>
-                <strong>Multi-AI Agent System:</strong> 기업 업무를 도와주는 RAG 기반 Multi-Agent 시스템을 구축하고, trace 정보를 활용한 평가 및 <strong>LLM-as-a-judge</strong>를 적용하여 신뢰성 있는 Agent를 구축함.
+                <h4 class="experience-item__title">Multi-AI Agent System</h4>
+                <p class="experience-item__summary">
+                  기업 업무를 도와주는 RAG 기반 Multi-Agent 시스템을 구축하고, trace 정보를 활용한 평가 및 <strong>LLM-as-a-judge</strong>를 적용하여 신뢰성 있는 Agent를 구축함.
+                </p>
               </li>
               <li>
-                <strong>기업용 IT 자산관리 대시보드:</strong> 복잡한 기업 IT 자산을 효과적으로 배치하여 의사결정을 돕는 대시보드를 Observability 솔루션(IBM Instana)의 정보를 통해 개발함. API 요청을 Batch 단위로 변경하여 초기 화면 로딩을 <strong>90% 이상</strong>, 전체 자산 수집 시간을 <strong>40% 이상</strong> 단축함.
+                <h4 class="experience-item__title">기업용 IT 자산관리 대시보드</h4>
+                <p class="experience-item__summary">
+                  복잡한 기업 IT 자산을 효과적으로 배치하여 의사결정을 돕는 대시보드를 Observability 솔루션(IBM Instana)의 정보를 통해 개발함. API 요청을 Batch 단위로 변경하여 초기 화면 로딩을 <strong>90% 이상</strong>, 전체 자산 수집 시간을 <strong>40% 이상</strong> 단축함.
+                </p>
               </li>
               <li>
-                <strong>Technical Seminars / Conferences:</strong> 기술 세미나와 컨퍼런스에서 <strong>10명 이상 고객사 실무 담당자</strong>에게 IBM 소프트웨어 솔루션을 소개하고, 후속 제품 도입 미팅을 주선함.
-              </li>
-            </ul>
-            <details class="disclosure">
-              <summary>
-                <svg class="disclosure__chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M6 3.5L10.5 8 6 12.5"></path>
-                </svg>
-                <span>컨퍼런스 · 세미나 (3)</span>
-              </summary>
-              <div class="disclosure__box">
-                <ul class="disclosure__list">
+                <h4 class="experience-item__title">Technical Seminars / Conferences</h4>
+                <p class="experience-item__summary">
+                  기술 세미나와 컨퍼런스에서 <strong>10명 이상 고객사 실무 담당자</strong>에게 IBM 소프트웨어 솔루션을 소개하고, 후속 제품 도입 미팅을 주선함.
+                </p>
+                <ul class="experience-events">
                   <li>
                     <a href="https://events.linuxfoundation.org/archive/2026/open-source-summit-korea/" target="_blank" rel="noopener noreferrer">Open Source Summit Korea 2026</a>
-                    <span class="disclosure__date">· 2026. 8. 11–12 · Linux Foundation</span>
+                    <span class="experience-event__meta">2026. 8. 11–12 · Linux Foundation</span>
                   </li>
                   <li>
                     <a href="https://events.linuxfoundation.org/mcp-dev-summit-seoul/" target="_blank" rel="noopener noreferrer">MCP Dev Summit Seoul 2026</a>
-                    <span class="disclosure__date">· 2026. 8. 13–14 · Linux Foundation / AAIF</span>
+                    <span class="experience-event__meta">2026. 8. 13–14 · Linux Foundation / AAIF</span>
                   </li>
                   <li>
                     <a href="https://www.ibm.com/kr-ko/think/videos" target="_blank" rel="noopener noreferrer">IBM AI Summit Korea 2026</a>
-                    <span class="disclosure__date">· 2026. 9. 1 · IBM</span>
+                    <span class="experience-event__meta">2026. 9. 1 · IBM</span>
                   </li>
                 </ul>
-              </div>
-            </details>
-          </li>
-
-          <li>
-            <div class="item-head">
-              <span class="item-title">Research Intern</span>
-              <span class="pill pill--blue">Research Lab</span>
-            </div>
-            <p class="item-org"><a href="https://ecsl.cau.ac.kr/" target="_blank" rel="noopener noreferrer">CAU Energy Conversion System LAB (ECSL)</a></p>
-            <p class="item-meta">Seoul, Korea · 2025. 7 – 2025. 10</p>
-            <ul class="exp-bullets">
-              <li>
-                <strong>폐석탄화력발전소 인프라를 활용한 지속가능한 AI 데이터센터 구축:</strong> 폐석탄화력발전소 AI 데이터센터 전환 사업을 기술 검토하고, <a href="https://engineering.fb.com/2018/06/05/data-center-engineering/statepoint-liquid-cooling/" target="_blank" rel="noopener noreferrer">StatePoint Liquid Cooling(SPLC)</a> 기반 냉각 방식을 분석해 에너지 효율적인 열 관리 설계에 기여함.
-              </li>
-              <li>
-                <strong>학술 활동:</strong> <em>JMST</em> 투고 논문 <strong>5편 이상</strong>의 방법론과 기술적 결과를 검토하고, 데이터센터 냉각과 미래 모빌리티 에너지시스템 관련 세미나에 참여함.
               </li>
             </ul>
-            <details class="disclosure">
-              <summary>
-                <svg class="disclosure__chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M6 3.5L10.5 8 6 12.5"></path>
-                </svg>
-                <span>워크숍 · 세미나 (2)</span>
-              </summary>
-              <div class="disclosure__box">
-                <ul class="disclosure__list">
+          </article>
+
+          <!-- ECSL -->
+          <article class="card card--exp">
+            <div class="card__head">
+              <div class="card__identity">
+                <h3 class="card__title"><a href="https://ecsl.cau.ac.kr/" target="_blank" rel="noopener noreferrer">CAU Energy Conversion System LAB (ECSL)</a></h3>
+                <p class="card__sub">Research Intern</p>
+                <p class="card__loc">
+                  <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 1 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                  <span>Seoul, Korea</span>
+                </p>
+              </div>
+              <span class="card__date-pill">2025. 7 – 2025. 10</span>
+            </div>
+
+            <ul class="experience-items">
+              <li>
+                <h4 class="experience-item__title">폐석탄화력발전소 인프라를 활용한 지속가능한 AI 데이터센터 구축</h4>
+                <p class="experience-item__summary">
+                  폐석탄화력발전소 AI 데이터센터 전환 사업을 기술 검토하고, <a href="https://engineering.fb.com/2018/06/05/data-center-engineering/statepoint-liquid-cooling/" target="_blank" rel="noopener noreferrer">StatePoint Liquid Cooling(SPLC)</a> 기반 냉각 방식을 분석해 에너지 효율적인 열 관리 설계에 기여함.
+                </p>
+              </li>
+              <li>
+                <h4 class="experience-item__title">학술 활동</h4>
+                <p class="experience-item__summary">
+                  <em>JMST</em> 투고 논문 <strong>5편 이상</strong>의 방법론과 기술적 결과를 검토하고, 데이터센터 냉각과 미래 모빌리티 에너지시스템 관련 세미나에 참여함.
+                </p>
+                <ul class="experience-events">
                   <li>
                     <a href="https://ksme.or.kr/Conference/ConferenceView.asp?AC=3&amp;CODE=C320250703&amp;sub_param=4&amp;top_param=1" target="_blank" rel="noopener noreferrer">제3회 전자장비냉각 및 열관리 통합 워크숍</a>
-                    <span class="disclosure__date">· 2025. 8. 11–12 · 더 플라자 서울</span>
+                    <span class="experience-event__meta">2025. 8. 11–12 · 더 플라자 서울</span>
                   </li>
                   <li>
                     <a href="https://me.snu.ac.kr/%EC%84%B8%EB%AF%B8%EB%82%98-%EB%B0%8F-%ED%96%89%EC%82%AC/?mod=document&amp;uid=21283" target="_blank" rel="noopener noreferrer">미래 모빌리티 에너지시스템 성능 및 안전성 개선 연구</a>
-                    <span class="disclosure__date">· 2025. 10. 22 · 서울대학교</span>
+                    <span class="experience-event__meta">2025. 10. 22 · 서울대학교</span>
                   </li>
                 </ul>
-              </div>
-            </details>
-          </li>
-        </ul>
+              </li>
+            </ul>
+          </article>
+        </div>
       </section>
 
       <!-- RESEARCH & PROJECTS -->
-      <section id="projects" class="section">
-        <div class="section-header">
+      <section id="projects" class="block">
+        <div class="section-heading">
           <h2 class="section-title">연구 및 프로젝트</h2>
-          <a class="section-repo-link" href="https://github.com/han942/ai-ds-projects" target="_blank" rel="noopener noreferrer">GitHub: ai-ds-projects<span class="ext-arrow" aria-hidden="true">↗</span></a>
+          <a class="repo-badge" href="https://github.com/han942/ai-ds-projects" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true">
+              <path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.6 9.6 0 0 1 12 6.84c.85 0 1.71.11 2.51.34 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"></path>
+            </svg>
+            <span>ai-ds-projects</span>
+          </a>
         </div>
 
         <div class="filter-bar" role="tablist" aria-label="연구 및 프로젝트 분야 필터">
-          <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" data-filter="all">전체 <span class="filter-tab__count">(5)</span></button>
-          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="llm">LLM · NLP <span class="filter-tab__count">(2)</span></button>
-          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="recsys">추천 · 데이터 <span class="filter-tab__count">(2)</span></button>
-          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="systems">AI 플랫폼 <span class="filter-tab__count">(1)</span></button>
+          <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" aria-controls="projects-grid" data-filter="all">전체 <span class="filter-tab__count">(5)</span></button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" aria-controls="projects-grid" data-filter="llm">LLM · NLP <span class="filter-tab__count">(2)</span></button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" aria-controls="projects-grid" data-filter="recsys">추천 · 데이터 <span class="filter-tab__count">(2)</span></button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" aria-controls="projects-grid" data-filter="systems">AI 플랫폼 <span class="filter-tab__count">(1)</span></button>
         </div>
 
-        <ul class="academic-list pub-list">
-          <!-- 1. LLM personalization -->
-          <li data-cat="llm">
-            <div class="item-head">
-              <span class="item-title">Activation Steering을 활용한 LLM 개인화 및 성능 평가 연구</span>
-              <span class="pill-row">
-                <span class="pill pill--blue">LLM · NLP</span>
-                <span class="item-meta">2026. 9 – 2026. 11</span>
-              </span>
+        <div id="projects-grid" class="projects-grid" role="tabpanel" data-active-filter="all">
+          <!-- Featured #1: LLM Personalization -->
+          <article class="card project-card project-card--featured" data-cat="llm">
+            <div class="card__head card__head--stacked">
+              <div class="card__eyebrow-row">
+                <span class="card__eyebrow-left">
+                  <span class="featured-tag">Featured</span>
+                  <span class="card__date-eyebrow">2026. 9 – 2026. 11</span>
+                </span>
+                <span class="metric-pill">일치율 0.61</span>
+              </div>
+              <h3 class="card__title">Activation Steering을 활용한 LLM 개인화 및 성능 평가 연구</h3>
             </div>
-            <p class="item-metric">PRISM 1,500명 · 설문 기반 일치율 0.61</p>
-            <p class="item-summary">
+            <p class="card__desc">
               <a href="https://arxiv.org/pdf/2404.16019" target="_blank" rel="noopener noreferrer">PRISM</a> 데이터셋(1,500명)을 활용해 <strong>Qwen3-4B</strong>와 <strong>Llama-3.1-8B-Instruct</strong>에서 추가 학습 없는 Activation Steering 기반 LLM 개인화를 검증하고, Jev-as-a-judge(Perplexity Decider) 방식을 기반으로 개인화 성능을 평가함. 설문 기반 steering은 품질을 유지하며 밝힌 선호 속성을 안정적으로 제어했으나(<strong>일치율 0.61</strong>), 원인 진단을 통해 Vanilla Steering만으로는 데이터 내 개인 신호 부족으로 실제 선호 개인화에 한계가 있음을 규명함.
             </p>
-            <div class="item-foot">
-              <span class="item-tech">Python · PyTorch · HuggingFace · Qwen3-4B · Llama-3.1-8B · OpenRouter · Perplexity Jev</span>
-              <span class="item-actions">
-                <a class="action-link" href="https://arxiv.org/pdf/2404.16019" target="_blank" rel="noopener noreferrer">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><path d="M14 2v6h6"></path></svg>
-                  데이터셋
-                </a>
-              </span>
+            <div class="card__meta">
+              <div class="tech-list">
+                <span class="tech-pill">Python</span>
+                <span class="tech-pill">PyTorch</span>
+                <span class="tech-pill">HuggingFace</span>
+                <span class="tech-pill">Qwen3-4B</span>
+                <span class="tech-pill">Llama-3.1-8B</span>
+                <span class="tech-pill">OpenRouter</span>
+                <span class="tech-pill">Perplexity Jev</span>
+              </div>
+              <div class="card__links">
+                <a class="project-link" href="https://arxiv.org/pdf/2404.16019" target="_blank" rel="noopener noreferrer">데이터셋<span class="ext-arrow" aria-hidden="true">↗</span></a>
+              </div>
             </div>
-          </li>
+          </article>
 
-          <!-- 2. Restaurant recommender -->
-          <li data-cat="recsys">
-            <div class="item-head">
-              <span class="item-title">방문·평점 이력 기반 Multi-Stage 맛집 추천 시스템</span>
-              <span class="pill-row">
-                <span class="pill pill--blue">추천 · 데이터</span>
-                <span class="pill pill--green">진행 중</span>
-                <span class="item-meta">2025. 12 – 현재</span>
-              </span>
+          <!-- 2. Restaurant Recommender -->
+          <article class="card project-card" data-cat="recsys">
+            <div class="card__head card__head--stacked">
+              <div class="card__eyebrow-row">
+                <span class="card__date-eyebrow">2025. 12 – 현재</span>
+                <span class="metric-pill">9만+ · 진행 중</span>
+              </div>
+              <h3 class="card__title">방문·평점 이력 기반 Multi-Stage 맛집 추천 시스템</h3>
             </div>
-            <p class="item-metric">9만+ 사용자 경험 데이터 · Two-Stage 파이프라인</p>
-            <p class="item-summary">
+            <p class="card__desc">
               Python 기반 크롤링을 통해 수집한 9만 건 이상의 사용자 경험 데이터를 활용해 Two-Stage 식당 추천 시스템을 개발하고, 개인화된 식당 추천의 품질을 향상시키기 위한 방법론을 연구하는 중입니다.
             </p>
-            <div class="item-foot">
-              <span class="item-tech">Python · PyTorch · PostgreSQL · MySQL · MLflow · Streamlit</span>
-              <span class="item-actions">
-                <a class="action-link" href="https://github.com/han942/ai-ds-projects/tree/main/projects/rating_recsys" target="_blank" rel="noopener noreferrer">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
-                  Code
-                </a>
-              </span>
+            <div class="card__meta">
+              <div class="tech-list">
+                <span class="tech-pill">Python</span>
+                <span class="tech-pill">PyTorch</span>
+                <span class="tech-pill">PostgreSQL</span>
+                <span class="tech-pill">MySQL</span>
+                <span class="tech-pill">MLflow</span>
+                <span class="tech-pill">Streamlit</span>
+              </div>
+              <div class="card__links">
+                <a class="project-link" href="https://github.com/han942/ai-ds-projects/tree/main/projects/rating_recsys" target="_blank" rel="noopener noreferrer">rating_recsys<span class="ext-arrow" aria-hidden="true">↗</span></a>
+              </div>
             </div>
-          </li>
+          </article>
 
-          <!-- 3. News simplification -->
-          <li data-cat="llm">
-            <div class="item-head">
-              <span class="item-title">LLM Fine-tuning을 활용한 청소년 맞춤 뉴스 번역</span>
-              <span class="pill-row">
-                <span class="pill pill--blue">LLM · NLP</span>
-                <span class="item-meta">2025. 3 – 2025. 7</span>
-              </span>
+          <!-- 3. News Simplification -->
+          <article class="card project-card" data-cat="llm">
+            <div class="card__head card__head--stacked">
+              <div class="card__eyebrow-row">
+                <span class="card__date-eyebrow">2025. 3 – 2025. 7</span>
+                <span class="metric-pill">75%+ 보존</span>
+              </div>
+              <h3 class="card__title">LLM Fine-tuning을 활용한 청소년 맞춤 뉴스 번역</h3>
             </div>
-            <p class="item-metric">15,894쌍 병렬 데이터 · 75%+ 수치 보존</p>
-            <p class="item-summary">
+            <p class="card__desc">
               국립국어원 말뭉치와 GPT-4o로 구축한 <strong>15,894쌍의 한국어 뉴스 기사</strong>를 기반으로 <a href="https://huggingface.co/google/gemma-3-1b-it" target="_blank" rel="noopener noreferrer">Gemma 3-1B</a>의 Fine-tuning을 수행함. 어려운 뉴스를 청소년 눈높이로 순화하면서 <strong>75% 이상 샘플</strong>에서 원문의 숫자·금액·비율을 모두 보존함.
             </p>
-            <div class="item-foot">
-              <span class="item-tech">Python · PyTorch · HuggingFace · Gemma 3-1B · TRL/PEFT</span>
-              <span class="item-actions">
-                <a class="action-link" href="https://github.com/han942/ai-ds-projects/tree/main/projects/NLP_Newspaper_CUAI" target="_blank" rel="noopener noreferrer">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
-                  Code
-                </a>
-              </span>
+            <div class="card__meta">
+              <div class="tech-list">
+                <span class="tech-pill">Python</span>
+                <span class="tech-pill">PyTorch</span>
+                <span class="tech-pill">HuggingFace</span>
+                <span class="tech-pill">Gemma 3-1B</span>
+                <span class="tech-pill">TRL/PEFT</span>
+              </div>
+              <div class="card__links">
+                <a class="project-link" href="https://github.com/han942/ai-ds-projects/tree/main/projects/NLP_Newspaper_CUAI" target="_blank" rel="noopener noreferrer">NLP_Newspaper_CUAI<span class="ext-arrow" aria-hidden="true">↗</span></a>
+              </div>
             </div>
-          </li>
+          </article>
 
-          <!-- 4. Hotel GEO diagnosis platform -->
-          <li data-cat="systems">
-            <div class="item-head">
-              <span class="item-title">URL 기반 호텔 AI 검색 노출도(GEO) 진단 플랫폼</span>
-              <span class="pill-row">
-                <span class="pill pill--gray">AI 플랫폼</span>
-                <span class="item-meta">2025. 12 – 2026. 3</span>
-              </span>
+          <!-- 4. Hotel GEO Diagnosis Platform -->
+          <article class="card project-card" data-cat="systems">
+            <div class="card__head card__head--stacked">
+              <div class="card__eyebrow-row">
+                <span class="card__date-eyebrow">2025. 12 – 2026. 3</span>
+                <span class="metric-pill">10+ 고객사</span>
+              </div>
+              <h3 class="card__title">URL 기반 호텔 AI 검색 노출도(GEO) 진단 플랫폼</h3>
             </div>
-            <p class="item-metric">10+ 고객사 · 자동 AI 검색 노출 진단</p>
-            <p class="item-summary">
+            <p class="card__desc">
               (주) Kaicore와 URL 기반 <strong><a href="https://en.wikipedia.org/wiki/Generative_engine_optimization" target="_blank" rel="noopener noreferrer">GEO</a></strong> 진단 플랫폼을 개발해 <strong>10곳 이상 고객사</strong>의 호텔 AI 검색 노출도 분석과 핵심 개선 사항 도출을 지원함. 리뷰 크롤러를 구축하고, MCP workflow를 활용해 에이전시 웹사이트의 UI/UX와 SEO/GEO 설정을 고도화함.
             </p>
-            <div class="item-foot">
-              <span class="item-tech">React · TypeScript · Vite · Tailwind CSS · Node.js · Playwright · SQLite · Resend · Docker</span>
+            <div class="card__meta">
+              <div class="tech-list">
+                <span class="tech-pill">React</span>
+                <span class="tech-pill">TypeScript</span>
+                <span class="tech-pill">Vite</span>
+                <span class="tech-pill">Tailwind CSS</span>
+                <span class="tech-pill">Node.js</span>
+                <span class="tech-pill">Playwright</span>
+                <span class="tech-pill">SQLite</span>
+                <span class="tech-pill">Resend</span>
+                <span class="tech-pill">Docker</span>
+              </div>
             </div>
-          </li>
+          </article>
 
-          <!-- 5. Global supermarket dashboard -->
-          <li data-cat="recsys">
-            <div class="item-head">
-              <span class="item-title">글로벌 소매 데이터 기반 성과 분석 및 매출 개선 전략 대시보드</span>
-              <span class="pill-row">
-                <span class="pill pill--blue">추천 · 데이터</span>
-                <span class="item-meta">2025. 3</span>
-              </span>
+          <!-- 5. Global Supermarket Dashboard -->
+          <article class="card project-card" data-cat="recsys">
+            <div class="card__head card__head--stacked">
+              <div class="card__eyebrow-row">
+                <span class="card__date-eyebrow">2025. 3</span>
+                <span class="metric-pill">5만+ 거래</span>
+              </div>
+              <h3 class="card__title">글로벌 소매 데이터 기반 성과 분석 및 매출 개선 전략 대시보드</h3>
             </div>
-            <p class="item-metric">51,290건 거래 분석 · 3가지 개선 방안</p>
-            <p class="item-summary">
+            <p class="card__desc">
               51,290건의 글로벌 소매 거래 데이터에 대한 고객·상품·시장·주문·배송 정보를 분석하고, 손실 요인 분석을 통해 할인 정책 및 상품 운영 전략을 포함한 3가지 비즈니스 개선 방안을 도출함.
             </p>
-            <div class="item-foot">
-              <span class="item-tech">Python · Pandas · SciPy · Seaborn · MySQL · Vanilla JS</span>
-              <span class="item-actions">
-                <a class="action-link" href="https://github.com/han942/ai-ds-projects/tree/main/projects/Global_Supermarket_Analysis" target="_blank" rel="noopener noreferrer">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
-                  Code
-                </a>
-                <a class="action-link" href="../projects/global-supermarket/dashboard.html" target="_blank" rel="noopener noreferrer">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
-                  Dashboard
-                </a>
-                <a class="action-link" href="https://github.com/han942/ai-ds-projects/blob/main/projects/Global_Supermarket_Analysis/Global_Supermarket_Analysis.pdf" target="_blank" rel="noopener noreferrer">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><path d="M14 2v6h6"></path></svg>
-                  Report
-                </a>
-              </span>
+            <div class="card__meta">
+              <div class="tech-list">
+                <span class="tech-pill">Python</span>
+                <span class="tech-pill">Pandas</span>
+                <span class="tech-pill">SciPy</span>
+                <span class="tech-pill">Seaborn</span>
+                <span class="tech-pill">MySQL</span>
+                <span class="tech-pill">Vanilla JS</span>
+              </div>
+              <div class="card__links">
+                <a class="project-link" href="https://github.com/han942/ai-ds-projects/tree/main/projects/Global_Supermarket_Analysis" target="_blank" rel="noopener noreferrer">Code<span class="ext-arrow" aria-hidden="true">↗</span></a>
+                <a class="project-link" href="../projects/global-supermarket/dashboard.html" target="_blank" rel="noopener noreferrer">Dashboard<span class="ext-arrow" aria-hidden="true">↗</span></a>
+                <a class="project-link" href="https://github.com/han942/ai-ds-projects/blob/main/projects/Global_Supermarket_Analysis/Global_Supermarket_Analysis.pdf" target="_blank" rel="noopener noreferrer">Report<span class="ext-arrow" aria-hidden="true">↗</span></a>
+              </div>
             </div>
-          </li>
-        </ul>
+          </article>
+        </div>
       </section>
 
       <!-- HACKATHONS & HONORS -->
-      <section id="hackathons" class="section">
-        <div class="section-header">
-          <h2 class="section-title">해커톤 · 수상</h2>
-        </div>
-        <ul class="academic-list">
-          <li>
-            <div class="item-head">
-              <span class="item-title"><a href="https://codex-community-korea.skysplit.chatgpt.site/en/hackathon/seoul-2026" target="_blank" rel="noopener noreferrer">Codex Community Hackathon</a> — Campus Mate</span>
-              <span class="pill-row">
-                <span class="pill pill--green">OpenAI · Top 5</span>
-                <span class="item-meta">2026. 8</span>
-              </span>
+      <section id="hackathons" class="block">
+        <h2 class="section-title">해커톤 · 수상</h2>
+
+        <div class="hack-grid">
+          <article class="card">
+            <div class="card__head card__head--stacked">
+              <div class="card__eyebrow-row">
+                <span class="card__date-eyebrow">2026. 8</span>
+                <span class="metric-pill">OpenAI Top 5</span>
+              </div>
+              <h3 class="card__title"><a href="https://codex-community-korea.skysplit.chatgpt.site/en/hackathon/seoul-2026" target="_blank" rel="noopener noreferrer">Codex Community Hackathon</a> — Campus Mate</h3>
+              <p class="card__sub">AI 기반 캠퍼스 점심 매칭 서비스</p>
             </div>
-            <p class="item-org">AI 기반 캠퍼스 점심 매칭 서비스</p>
-            <p class="item-summary">
+            <p class="card__desc">
               OpenAI가 주최한 해커톤에서 <strong>Top 5</strong> 서비스로 선정됨. 시간표·선호 기반 필터와 관심사 기반 랭킹 알고리즘을 결합한 학생 점심 매칭 서비스를 구현함.
             </p>
-            <div class="item-foot">
-              <span class="item-tech">React · TypeScript · Vite · Express · PostgreSQL · Supabase Auth · Docker Compose</span>
-              <span class="item-actions">
-                <a class="action-link" href="https://campusmate.site" target="_blank" rel="noopener noreferrer">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polygon points="10 8 16 12 10 16 10 8"></polygon></svg>
-                  Live Demo
-                </a>
-                <a class="action-link" href="https://github.com/han942/codex-hackathon" target="_blank" rel="noopener noreferrer">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
-                  Code
-                </a>
-              </span>
+            <div class="card__meta">
+              <div class="tech-list">
+                <span class="tech-pill">React</span>
+                <span class="tech-pill">TypeScript</span>
+                <span class="tech-pill">Vite</span>
+                <span class="tech-pill">Express</span>
+                <span class="tech-pill">PostgreSQL</span>
+                <span class="tech-pill">Supabase Auth</span>
+                <span class="tech-pill">Docker Compose</span>
+              </div>
+              <div class="card__links">
+                <a class="project-link" href="https://campusmate.site" target="_blank" rel="noopener noreferrer">Live Demo<span class="ext-arrow" aria-hidden="true">↗</span></a>
+                <a class="project-link" href="https://github.com/han942/codex-hackathon" target="_blank" rel="noopener noreferrer">codex-hackathon<span class="ext-arrow" aria-hidden="true">↗</span></a>
+              </div>
             </div>
-          </li>
+          </article>
 
-          <li>
-            <div class="item-head">
-              <span class="item-title">사기 계좌 탐지를 위한 AI 모델 개발</span>
-              <span class="pill-row">
-                <span class="pill pill--green">대상 (1위)</span>
-                <span class="pill pill--gray">AP +20%</span>
-                <span class="item-meta">2025. 5</span>
-              </span>
+          <article class="card">
+            <div class="card__head card__head--stacked">
+              <div class="card__eyebrow-row">
+                <span class="card__date-eyebrow">2025. 5</span>
+                <span class="metric-pill">대상 · AP +20%</span>
+              </div>
+              <h3 class="card__title">사기 계좌 탐지를 위한 AI 모델 개발</h3>
+              <p class="card__sub">교내 데이터 경진대회</p>
             </div>
-            <p class="item-org">교내 데이터 경진대회</p>
-            <p class="item-summary">
+            <p class="card__desc">
               XGBoost·CatBoost Ensemble 모델과 Optuna를 이용한 하이퍼파라미터 튜닝으로 <strong>대상(1위)</strong>을 수상함. Baseline 대비 <strong>Average Precision(AP)을 20% 이상</strong> 개선하고, 변수 중요도 분석으로 예측 근거를 설명하는 발표를 수행함.
             </p>
-            <div class="item-foot">
-              <span class="item-tech">Python · XGBoost · CatBoost · Optuna</span>
+            <div class="card__meta">
+              <div class="tech-list">
+                <span class="tech-pill">Python</span>
+                <span class="tech-pill">XGBoost</span>
+                <span class="tech-pill">CatBoost</span>
+                <span class="tech-pill">Optuna</span>
+              </div>
             </div>
-          </li>
-        </ul>
+          </article>
+        </div>
       </section>
 
       <footer class="footer">
-        <span>© <span id="year">2026</span> 한승원.</span>
-        <span>최종 업데이트: 2026. 12</span>
+        <span>© <span id="year">2026</span> 한승원</span>
+        <span class="footer__right">
+          <a href="../specific/">전체 상세 CV<span class="ext-arrow" aria-hidden="true">↗</span></a>
+          <span class="footer__sep" aria-hidden="true">·</span>
+          <span>최종 업데이트: 2026. 12</span>
+        </span>
       </footer>
     </main>
   </div>
